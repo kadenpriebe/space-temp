@@ -1,0 +1,5 @@
+mode,model,worst_margin,worst_well,worst_omission,passed,stable
+continuous,ordered,1,0,-1,False,False
+continuous,selected5,1,0,-1,False,False
+original,ordered,1,0,0,False,False
+original,selected5,2,0,1,True,True
