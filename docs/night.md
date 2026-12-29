@@ -29,6 +29,12 @@ We checked **all 495 schedules** with one current reading and four earlier ones 
 
 The ranking rule required an average gain of 0.030 in within-field Spearman correlation and improvement in a strict majority of fields. The selection rule sets a different bar. Among the 110 schedules that ranked the hit flag better, **47 lost hits** against at least one control on one date. [Training directly on useful outcomes](night-yield.md), including families lost to follow-up, also failed to give consistent gains. Both dates are familiar. The capacity limit was simulated.
 
+## What if taking fewer images frees up a slot?
+
+If skipping four earlier reporter images buys enough time to follow a fourth family per field, the [tradeoff changes](night-capacity.md). On 2022, Current then found seven hits in 24 choices versus eight in 18 with spaced imaging. On 2021 both found two. At five slots per field, Current matched the spaced example’s hit counts in every field.
+
+With four slots for Current, only six of 495 three-slot schedules found more hits than both Current and Burst on both dates. None cleared the stricter selection rule. These are hypothetical exchanges. We did not measure how much imaging or follow-up costs.
+
 ## What did the other experiments show?
 
 | Data | What improved | What limits the claim |

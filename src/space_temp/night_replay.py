@@ -18,6 +18,7 @@ STAGES = (
     "reverse",
     "reverse-score",
     "agreement",
+    "capacity",
     "yield",
     "yield-score",
 )

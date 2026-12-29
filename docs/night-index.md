@@ -36,6 +36,7 @@ The left column opens a study or result. A plan states the comparisons for that 
 | [Better rankings often failed to buy better choices](night-reverse.md) | [Plan](night-reverse-plan.md) · [Forecasts](night-reverse-fit.md) |
 | [Does a better ranking help choose three families?](night-agreement.md) | Post hoc check |
 | [Did training for the decision improve it?](night-yield.md) | [Plan](night-yield-plan.md) · [Forecasts](night-yield-fit.md) |
+| [Four earlier images or one more family?](night-capacity.md) | Post hoc check |
 
 ## Mouse organoids and transfer
 

@@ -17,9 +17,10 @@ The first run retrieves two [pinned Teague files](night-teague.md), about 65 MB 
 | [Spaced or recent](night-burst.md) | Hold the reporter image count fixed. [Require all family members](night-members.md) as a sensitivity check. |
 | [Reverse the dates](night-reverse.md) | Fit on each date separately. Check the same 495 schedules on each other date. |
 | [Match the ranking target](night-agreement.md) | Change the score to the exact hit flag used for selection. |
+| [Earlier images or another slot](night-capacity.md) | Let the model with fewer images choose additional families. |
 | [Train for the choice](night-yield.md) | Include families without an observed outcome when fitting a new prediction model. |
 
-The expected final line is `42 CSV files matched the published results byte for byte.` We verified it from a clean source export using a second copy of the input files. The runs use the repository's fixed earlier schedule and forecast fingerprints as checks. They do not repeat every historical schedule search. Raw data, predictions for individual cells and tracking records stay local.
+The expected final line is `45 CSV files matched the published results byte for byte.` We verified it from a clean source export using a second copy of the input files. The runs use the repository's fixed earlier schedule and forecast fingerprints as checks. They do not repeat every historical schedule search. Raw data, predictions for individual cells and tracking records stay local.
 
 A disagreement stops the command at the failing stage. Compare the Python and library versions with the [pinned environment](../constraints.txt) and check the stage's linked methods before interpreting a difference. Byte equality is stricter than equality of scientific conclusions.
 
