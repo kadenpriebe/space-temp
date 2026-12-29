@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 446" width="960" height="446" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">Proposed Space-Temp model</title>
+<desc id="desc">In this design, separate encoders read RNA, protein, chemical and image data. A common model combines these with nearby cells and earlier measurements to infer missing values, forecast changes and choose the next measurement.</desc>
+<rect x="0" y="0" width="960" height="446" rx="15" fill="#f7faf9" stroke="none" stroke-width="1.5"/>
+<g transform="translate(120 43) scale(0.82)">
+<path d="M-42 14C-14 15 -19 -24 3 -20S7 18 24 15Q34 14 42 3" stroke="#00776c" stroke-width="4" fill="none"/>
+<path d="M-38,14L-42,2" stroke="#00776c" stroke-width="2.6" fill="none"/>
+<circle cx="-42" cy="2" r="2.3" fill="#00776c" stroke="none" stroke-width="2"/>
+<path d="M-29,10L-35,-2" stroke="#00776c" stroke-width="2.6" fill="none"/>
+<circle cx="-35" cy="-2" r="2.3" fill="#00776c" stroke="none" stroke-width="2"/>
+<path d="M-22,3L-32,-6" stroke="#00776c" stroke-width="2.6" fill="none"/>
+<circle cx="-32" cy="-6" r="2.3" fill="#00776c" stroke="none" stroke-width="2"/>
+<path d="M-16,-9L-26,-16" stroke="#00776c" stroke-width="2.6" fill="none"/>
+<circle cx="-26" cy="-16" r="2.3" fill="#00776c" stroke="none" stroke-width="2"/>
+<path d="M-10,-16L-16,-27" stroke="#00776c" stroke-width="2.6" fill="none"/>
+<circle cx="-16" cy="-27" r="2.3" fill="#00776c" stroke="none" stroke-width="2"/>
+<path d="M-3,-20L-5,-32" stroke="#00776c" stroke-width="2.6" fill="none"/>
+<circle cx="-5" cy="-32" r="2.3" fill="#00776c" stroke="none" stroke-width="2"/>
+<path d="M5,-19L12,-30" stroke="#00776c" stroke-width="2.6" fill="none"/>
+<circle cx="12" cy="-30" r="2.3" fill="#00776c" stroke="none" stroke-width="2"/>
+<path d="M12,-10L24,-15" stroke="#00776c" stroke-width="2.6" fill="none"/>
+<circle cx="24" cy="-15" r="2.3" fill="#00776c" stroke="none" stroke-width="2"/>
+<path d="M15,1L27,-4" stroke="#00776c" stroke-width="2.6" fill="none"/>
+<circle cx="27" cy="-4" r="2.3" fill="#00776c" stroke="none" stroke-width="2"/>
+<path d="M20,13L25,26" stroke="#00776c" stroke-width="2.6" fill="none"/>
+<circle cx="25" cy="26" r="2.3" fill="#00776c" stroke="none" stroke-width="2"/>
+<path d="M30,13L36,23" stroke="#00776c" stroke-width="2.6" fill="none"/>
+<circle cx="36" cy="23" r="2.3" fill="#00776c" stroke="none" stroke-width="2"/>
+<path d="M38,7L48,14" stroke="#00776c" stroke-width="2.6" fill="none"/>
+<circle cx="48" cy="14" r="2.3" fill="#00776c" stroke="none" stroke-width="2"/>
+</g>
+<text x="120" y="96" font-size="20" font-weight="700" fill="#163644" text-anchor="middle">RNA</text>
+<path d="M120,110L120,126" stroke="#425f69" stroke-width="2" fill="none"/>
+<g transform="translate(360 43) scale(0.82)">
+<path d="M-42 4C-35 -18 -8 -22 -17 2S-43 16 -28 -6S-6 29 8 16S-15 -28 8 -23S0 15 22 16S42 -27 23 -12S35 21 45 0" stroke="#365ba0" stroke-width="4.4" fill="none"/>
+<circle cx="-42" cy="4" r="4" fill="#ffffff" stroke="#365ba0" stroke-width="2.4"/>
+<circle cx="45" cy="0" r="4" fill="#ffffff" stroke="#365ba0" stroke-width="2.4"/>
+</g>
+<text x="360" y="96" font-size="20" font-weight="700" fill="#163644" text-anchor="middle">Proteins</text>
+<path d="M360,110L360,126" stroke="#425f69" stroke-width="2" fill="none"/>
+<g transform="translate(600 43) scale(0.82)">
+<path d="M-46 -28V23H47" stroke="#163644" stroke-width="2.2" fill="none"/>
+<path d="M-39,22L-39,11" stroke="#bc521f" stroke-width="3" fill="none"/>
+<path d="M-33,22L-33,-1" stroke="#bc521f" stroke-width="3" fill="none"/>
+<path d="M-27,22L-27,16" stroke="#bc521f" stroke-width="3" fill="none"/>
+<path d="M-21,22L-21,5" stroke="#bc521f" stroke-width="3" fill="none"/>
+<path d="M-15,22L-15,-17" stroke="#bc521f" stroke-width="3" fill="none"/>
+<path d="M-9,22L-9,14" stroke="#bc521f" stroke-width="3" fill="none"/>
+<path d="M-3,22L-3,-5" stroke="#bc521f" stroke-width="3" fill="none"/>
+<path d="M3,22L3,-28" stroke="#bc521f" stroke-width="3" fill="none"/>
+<path d="M9,22L9,10" stroke="#bc521f" stroke-width="3" fill="none"/>
+<path d="M15,22L15,15" stroke="#bc521f" stroke-width="3" fill="none"/>
+<path d="M21,22L21,1" stroke="#bc521f" stroke-width="3" fill="none"/>
+<path d="M27,22L27,16" stroke="#bc521f" stroke-width="3" fill="none"/>
+<path d="M33,22L33,-7" stroke="#bc521f" stroke-width="3" fill="none"/>
+<path d="M39,22L39,13" stroke="#bc521f" stroke-width="3" fill="none"/>
+</g>
+<text x="600" y="96" font-size="20" font-weight="700" fill="#163644" text-anchor="middle">Chemical signals</text>
+<path d="M600,110L600,126" stroke="#425f69" stroke-width="2" fill="none"/>
+<g transform="translate(840 43) scale(0.82)">
+<rect x="-36" y="-26" width="72" height="52" rx="6" fill="#ffffff" stroke="#163644" stroke-width="2.5"/>
+<path d="M-21 6Q-30 -9 -13 -11C-4 -13 0 -25 12 -14S32 -7 25 5S10 9 5 15S-17 20 -21 6Z" stroke="#00776c" stroke-width="2.2" fill="#d6eee9"/>
+<circle cx="0" cy="-5" r="3.6" fill="#00776c" stroke="none" stroke-width="2"/>
+<circle cx="10" cy="6" r="3.6" fill="#00776c" stroke="none" stroke-width="2"/>
+<circle cx="-11" cy="6" r="3.6" fill="#00776c" stroke="none" stroke-width="2"/>
+<circle cx="13" cy="-6" r="3.6" fill="#00776c" stroke="none" stroke-width="2"/>
+</g>
+<text x="840" y="96" font-size="20" font-weight="700" fill="#163644" text-anchor="middle">Images</text>
+<path d="M840,110L840,126" stroke="#425f69" stroke-width="2" fill="none"/>
+<path d="M120 126H840" stroke="#425f69" stroke-width="2" fill="none"/>
+<path d="M480,126L480,148" stroke="#425f69" stroke-width="2.2" fill="none"/>
+<path d="M474.4,139.7L480,148L485.6,139.7" stroke="#425f69" stroke-width="2.2" fill="none"/>
+<rect x="245" y="154" width="470" height="54" rx="12" fill="#ffffff" stroke="#a3b8bd" stroke-width="1.5"/>
+<text x="480" y="188" font-size="20" font-weight="500" fill="#163644" text-anchor="middle">Read each type of data with its own encoder</text>
+<path d="M480,208L480,234" stroke="#425f69" stroke-width="2.2" fill="none"/>
+<path d="M474.4,225.7L480,234L485.6,225.7" stroke="#425f69" stroke-width="2.2" fill="none"/>
+<rect x="276" y="241" width="408" height="77" rx="14" fill="#d6eee9" stroke="#00776c" stroke-width="2.2"/>
+<text x="480" y="273" font-size="23" font-weight="700" fill="#00776c" text-anchor="middle">Shared model of the tissue</text>
+<text x="480" y="300" font-size="18" font-weight="500" fill="#163644" text-anchor="middle">What is happening at each location?</text>
+<path d="M211,279L269,279" stroke="#425f69" stroke-width="2.2" fill="none"/>
+<path d="M260.7,284.6L269,279L260.7,273.4" stroke="#425f69" stroke-width="2.2" fill="none"/>
+<path d="M749,279L691,279" stroke="#425f69" stroke-width="2.2" fill="none"/>
+<path d="M699.3,273.4L691,279L699.3,284.6" stroke="#425f69" stroke-width="2.2" fill="none"/>
+<g transform="translate(117 252) scale(1)">
+<path d="M0,1L-20,-11" stroke="#8faab0" stroke-width="1.8" fill="none"/>
+<path d="M0,1L0,-22" stroke="#8faab0" stroke-width="1.8" fill="none"/>
+<path d="M0,1L21,-10" stroke="#8faab0" stroke-width="1.8" fill="none"/>
+<path d="M0,1L-21,13" stroke="#8faab0" stroke-width="1.8" fill="none"/>
+<path d="M0,1L0,24" stroke="#8faab0" stroke-width="1.8" fill="none"/>
+<path d="M0,1L21,13" stroke="#8faab0" stroke-width="1.8" fill="none"/>
+<circle cx="-20" cy="-11" r="7" fill="#ffffff" stroke="#425f69" stroke-width="2.1"/>
+<circle cx="0" cy="-22" r="7" fill="#ffffff" stroke="#425f69" stroke-width="2.1"/>
+<circle cx="21" cy="-10" r="7" fill="#ffffff" stroke="#425f69" stroke-width="2.1"/>
+<circle cx="0" cy="1" r="7" fill="#00776c" stroke="#00776c" stroke-width="2.1"/>
+<circle cx="-21" cy="13" r="7" fill="#ffffff" stroke="#425f69" stroke-width="2.1"/>
+<circle cx="0" cy="24" r="7" fill="#ffffff" stroke="#425f69" stroke-width="2.1"/>
+<circle cx="21" cy="13" r="7" fill="#ffffff" stroke="#425f69" stroke-width="2.1"/>
+</g>
+<text x="117" y="305" font-size="20" font-weight="600" fill="#163644" text-anchor="middle">Nearby cells</text>
+<g transform="translate(843 252) scale(1)">
+<path d="M-34 -18V22H37" stroke="#163644" stroke-width="2" fill="none"/>
+<path d="M-26 10L-10 -4L8 3L28 -19" stroke="#bc521f" stroke-width="2.8" fill="none"/>
+<circle cx="-26" cy="10" r="3.5" fill="#ffffff" stroke="#bc521f" stroke-width="2.2"/>
+<circle cx="-10" cy="-4" r="3.5" fill="#ffffff" stroke="#bc521f" stroke-width="2.2"/>
+<circle cx="8" cy="3" r="3.5" fill="#ffffff" stroke="#bc521f" stroke-width="2.2"/>
+<circle cx="28" cy="-19" r="3.5" fill="#ffffff" stroke="#bc521f" stroke-width="2.2"/>
+</g>
+<text x="843" y="305" font-size="20" font-weight="600" fill="#163644" text-anchor="middle">Earlier readings</text>
+<path d="M480 319V342 M160 342H800" stroke="#425f69" stroke-width="2.1" fill="none"/>
+<path d="M160,342L160,363" stroke="#425f69" stroke-width="2.1" fill="none"/>
+<path d="M154.4,354.7L160,363L165.6,354.7" stroke="#425f69" stroke-width="2.1" fill="none"/>
+<text x="160" y="394" font-size="22" font-weight="700" fill="#163644" text-anchor="middle">Fill in gaps</text>
+<text x="160" y="422" font-size="18" font-weight="500" fill="#425f69" text-anchor="middle">Which signal is missing?</text>
+<path d="M480,342L480,363" stroke="#425f69" stroke-width="2.1" fill="none"/>
+<path d="M474.4,354.7L480,363L485.6,354.7" stroke="#425f69" stroke-width="2.1" fill="none"/>
+<text x="480" y="394" font-size="22" font-weight="700" fill="#163644" text-anchor="middle">Forecast change</text>
+<text x="480" y="422" font-size="18" font-weight="500" fill="#425f69" text-anchor="middle">What happens next?</text>
+<path d="M800,342L800,363" stroke="#425f69" stroke-width="2.1" fill="none"/>
+<path d="M794.4,354.7L800,363L805.6,354.7" stroke="#425f69" stroke-width="2.1" fill="none"/>
+<text x="800" y="394" font-size="22" font-weight="700" fill="#163644" text-anchor="middle">Guide sampling</text>
+<text x="800" y="422" font-size="18" font-weight="500" fill="#425f69" text-anchor="middle">Where should we look?</text>
+</svg>
