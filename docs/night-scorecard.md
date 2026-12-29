@@ -25,6 +25,8 @@ python src/space_temp/night_scorecard.py --out runs/night/scorecard
 diff -r results/night/scorecard runs/night/scorecard
 ```
 
+To train a model from the public data, follow the [single-study and full replay guide](night-benchmarks.md).
+
 The reader checks reference values, compares movie summaries with fold results and checks donor averages and paired differences for feedback. It reads eight-decimal summaries. The original scripts train and score each model. This quick check cannot detect every change in the raw inputs or validate a new donor.
 
 | Published rows | Candidate studies |

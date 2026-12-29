@@ -10,6 +10,7 @@ The left column opens a study or result. A plan states the comparisons for that 
 | --- | --- |
 | [Which claims will survive a harder test?](night-plan.md) | Included in study |
 | [Did we hit the original targets?](night-scorecard.md) | Included in study |
+| [Refit a candidate and check it against the scorecard](night-benchmarks.md) | Included in study |
 | [Reproduce the three-slot study](night-replay.md) | Included in study |
 
 ## Human stem cells and final stains

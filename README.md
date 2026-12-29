@@ -209,7 +209,7 @@ The [SpatialGlue tonsil sections](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi
 
 Use Python 3.12. A CPU is enough. The tests use small examples and published summary tables. They require no raw research data.
 
-To [check the three original targets](docs/night-scorecard.md) before installing dependencies, run `python src/space_temp/night_scorecard.py` from the repository root.
+To [check the three original targets](docs/night-scorecard.md) before installing dependencies, run `python src/space_temp/night_scorecard.py` from the repository root. To [retrain a single method or the full set](docs/night-benchmarks.md), install the dependencies and fetch the inputs for that task.
 
 ```sh
 git clone --branch experiments/metric-search https://github.com/kadenpriebe/space-temp.git
