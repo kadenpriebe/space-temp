@@ -1,0 +1,5 @@
+mode,model,min_families,status,stable
+original,ordered,10,miss,False
+original,selected5,10,miss,False
+continuous,ordered,5,inconclusive,False
+continuous,selected5,5,inconclusive,False

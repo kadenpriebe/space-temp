@@ -1,0 +1,13 @@
+mode,movie,well,eligible,families,multi,possible,observed,retained,multi_retained,scored
+original,220928_F01,1,77,30,28,73,53,28,20,31
+original,220928_F02,1,90,49,25,66,52,36,13,20
+original,220928_F03,1,60,29,17,56,45,23,12,39
+original,220928_F04,2,16,10,5,7,11,8,2,4
+original,220928_F05,2,28,19,5,14,20,15,3,7
+original,220928_F06,2,17,9,7,9,12,7,5,5
+continuous,220928_F01,1,77,30,28,73,43,27,12,21
+continuous,220928_F02,1,90,49,25,66,15,11,4,4
+continuous,220928_F03,1,60,29,17,56,26,18,5,12
+continuous,220928_F04,2,16,10,5,7,5,4,1,1
+continuous,220928_F05,2,28,19,5,14,10,9,1,1
+continuous,220928_F06,2,17,9,7,9,9,6,3,3
