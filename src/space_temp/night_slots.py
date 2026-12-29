@@ -20,7 +20,7 @@ RULES = [*SIMPLE, *MODELS, "selected5_local"]
 KEY = ["movie", "well", "root"]
 
 
-def priorities(meta, forecasts):
+def priorities(meta, forecasts, rules=RULES):
     if not meta.columns.isin(
         ["date", "movie", "well", "cell", "root", "donor", "visible"]
     ).all():
@@ -28,7 +28,7 @@ def priorities(meta, forecasts):
     if set(meta.date) != {t.TEST} or meta.duplicated(["movie", "cell"]).any():
         raise ValueError("Expected unique held-out cells")
     inputs = meta[KEY].copy()
-    for name in RULES:
+    for name in rules:
         if name != "size":
             inputs[name] = forecasts[name][:, t.MARKERS.index("ISL1")]
             if not np.isfinite(inputs[name]).all():
@@ -38,7 +38,7 @@ def priorities(meta, forecasts):
     rng = np.random.default_rng(534821)
     family["tie"] = rng.permutation(len(family))
     catalogs = []
-    for method in RULES:
+    for method in rules:
         ordered = family.sort_values(
             ["movie", method, "tie"], ascending=[True, False, True]
         )

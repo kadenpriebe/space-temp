@@ -1,0 +1,13 @@
+movie,schedule,eligible,complete,missing
+220928_F01,spaced,77,76,2
+220928_F02,spaced,90,90,0
+220928_F03,spaced,60,59,1
+220928_F04,spaced,16,16,0
+220928_F05,spaced,28,27,1
+220928_F06,spaced,17,17,0
+220928_F01,burst,77,77,0
+220928_F02,burst,90,90,0
+220928_F03,burst,60,60,0
+220928_F04,burst,16,16,0
+220928_F05,burst,28,28,0
+220928_F06,burst,17,17,0
