@@ -1,0 +1,10 @@
+mode,date,schedules,timing,learning,joint
+current_cells,210827,495,38,16,5
+current_cells,220928,495,25,37,7
+current_cells,both,495,3,1,0
+consecutive,210827,495,12,9,5
+consecutive,220928,495,0,90,0
+consecutive,both,495,0,0,0
+all_members,210827,495,131,13,13
+all_members,220928,495,70,33,15
+all_members,both,495,34,0,0
