@@ -3,6 +3,7 @@
 import argparse
 import tarfile
 from concurrent.futures import ProcessPoolExecutor
+from functools import partial
 from pathlib import Path
 
 import numpy as np
@@ -72,7 +73,7 @@ def choose(replay, policy, acquired, rng):
     return int(np.argmax(variance(k, cross, idx, pred)))
 
 
-def plan(replay, policy, read, seed):
+def plan(replay, policy, read, seed, chooser=choose):
     """Only a budget-limited callback can reveal a site's measured protein values."""
     if policy not in POLICIES or len(replay.prior) < 15:
         raise ValueError("Invalid policy or pool")
@@ -88,25 +89,26 @@ def plan(replay, policy, read, seed):
                     outputs.append((policy, name, len(idx), pred))
         if len(acquired) == 15:
             return outputs, tuple(acquired)
-        j = choose(replay, policy, acquired, rng)
+        j = chooser(replay, policy, acquired, rng)
         if j in acquired:
             raise ValueError("Site measured twice")
         acquired[j] = read(j)
 
 
-def task(job):
+def task(job, tests=TESTS, prepare=None):
     block, phase, mask, start, stop = job
     field = block.field
     rows, overlap = [], []
     for repeat in range(start, stop):
-        seed = TESTS[phase][0] + repeat
+        seed = tests[phase][0] + repeat
         pool, test = sampling.splits(field.xy, seed, region=mask == "region")
         replay = base.build(block.maps, block.reference, pool, test)
         predictions = [("reference", "zero", 0, replay.query)]
+        chooser = choose if prepare is None else prepare(block.maps, pool, test, seed)
         sites = {}
         for policy in POLICIES:
             forecast, chosen = plan(
-                replay, policy, lambda i, p=pool: field.y[p[i]], seed
+                replay, policy, lambda i, p=pool: field.y[p[i]], seed, chooser
             )
             predictions.extend(forecast)
             sites[policy] = set(chosen[sampling.START :])
@@ -120,7 +122,7 @@ def task(job):
     return rows, overlap
 
 
-def compare(rows, overlap):
+def compare(rows, overlap, tests=TESTS):
     index = ["phase", "mask", "repeat", "donor", "field"]
     df = pd.DataFrame(rows, columns=[*index, "policy", "model", "sites", "rho"])
     keys = ["phase", "mask", "policy", "model", "sites"]
@@ -141,7 +143,7 @@ def compare(rows, overlap):
             ("target", "mixed", "mixed"),
         ]:
             delta = scores[a, "mixed"] - scores[b, model]
-            if len(delta) != TESTS[phase][1] or not np.isfinite(delta).all():
+            if len(delta) != tests[phase][1] or not np.isfinite(delta).all():
                 raise ValueError("Missing paired results")
             contrasts.append(
                 [
@@ -224,7 +226,8 @@ def check(summary, ref):
         raise ValueError("Failed to reproduce earlier shared comparisons")
 
 
-def run(data, jobs):
+def run(data, jobs, tests=TESTS, prepare=None):
+    worker = partial(task, tests=tests, prepare=prepare)
     path = data / "stonsil.tar"
     download.verify_file(path, download.manifest()[path.name])
     with tarfile.open(data / "stonsil.tar") as archive:
@@ -241,18 +244,18 @@ def run(data, jobs):
             priors = calibration.prior_for_donor(train, [(f.xy, f.x) for f in test])
             for f, prior in zip(test, priors, strict=True):
                 block = base.Block(f, sampling.features(f.xy, f.x), prior)
-                for phase, (_, n) in TESTS.items():
+                for phase, (_, n) in tests.items():
                     work = [
                         (block, phase, mask, k, min(k + 8, n))
                         for mask in base.MASKS
                         for k in range(0, n, 8)
                     ]
-                    for i, (results, counts) in enumerate(pool.map(task, work), 1):
+                    for i, (results, counts) in enumerate(pool.map(worker, work), 1):
                         rows.extend(results)
                         overlap.extend(counts)
                         if i % 8 == 0:
                             print(f.name, phase, i, len(work), flush=True)
-    tables = compare(rows, overlap)
+    tables = compare(rows, overlap, tests)
     check(tables["summary"], pd.read_csv("results/night/learn/summary.csv"))
     tables["decision"] = decide(tables["paired"])
     return tables
