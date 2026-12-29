@@ -42,7 +42,7 @@ One explanation is that nearby frames have correlated measurement errors. Anothe
 
 ## Reproduce
 
-Use the [original recordings](night-time.md#reproduce) and [additional recordings](night-perturbations.md#reproduce). The code checks the cutoff roster sizes and reproduces current, average and geometry scores for every evaluation movie before exporting tables.
+Use the [original recordings](night-time.md#reproduce) and [additional recordings](night-perturbations.md#reproduce-the-cutoff-audit). The code checks the cutoff roster sizes and reproduces current, average and geometry scores for every evaluation movie before exporting tables.
 
 ```sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m space_temp.night_reliability --training data/tracks --data data/perturbations --out runs/night/reliability
