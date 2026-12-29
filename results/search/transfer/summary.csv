@@ -1,0 +1,15 @@
+inputs,training,local,spatial
+supplied,Coskun,0.47079027,0.46719578
+supplied,Tay,0.50201599,0.49742212
+supplied,joint,0.49826322,0.50095249
+supplied,shuffled,,0.49786530
+visible_both,Coskun,0.32228643,0.33827381
+visible_both,Tay,0.24720444,0.26514386
+visible_both,joint,0.33067832,0.35363694
+visible_both,shuffled,,0.33037597
+visible_both_standard_settings,joint,0.32054353,0.31454090
+visible_test_only,Coskun,0.18348737,0.15824656
+visible_test_only,Tay,0.17125868,0.16582395
+visible_test_only,joint,0.17314670,0.16581014
+visible_test_only,shuffled,,0.17320546
+visible_test_only_fraction_settings,joint,0.11734489,0.13899352
