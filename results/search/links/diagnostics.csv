@@ -1,0 +1,5 @@
+task,policy,rho
+protein_to_mass,coordinates_plus_residual,0.48449141
+protein_to_mass,partial_rho,0.09062167
+rna_to_protein,coordinates_plus_residual,0.62768354
+rna_to_protein,partial_rho,0.72192448

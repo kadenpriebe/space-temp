@@ -1,0 +1,17 @@
+task,policy,rho
+protein_to_mass,coordinate_probe,0.48463517
+protein_to_mass,coordinates_only,0.50830586
+protein_to_mass,molecular_ensemble,0.32884751
+protein_to_mass,original_local,0.30903219
+protein_to_mass,original_spatial,0.31948402
+protein_to_mass,single_best_inner,0.32656457
+protein_to_mass,tuned_local,0.29206490
+protein_to_mass,tuned_spatial,0.31581666
+rna_to_protein,coordinate_probe,0.67004527
+rna_to_protein,coordinates_only,-0.00038834
+rna_to_protein,molecular_ensemble,0.70607289
+rna_to_protein,original_local,0.62054291
+rna_to_protein,original_spatial,0.66576074
+rna_to_protein,single_best_inner,0.69968475
+rna_to_protein,tuned_local,0.62687641
+rna_to_protein,tuned_spatial,0.70607289

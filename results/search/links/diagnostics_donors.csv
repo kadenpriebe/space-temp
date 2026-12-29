@@ -1,0 +1,9 @@
+task,policy,held_out,median_rho
+protein_to_mass,coordinates_plus_residual,A,0.40082333
+protein_to_mass,coordinates_plus_residual,E,0.54682391
+protein_to_mass,partial_rho,A,0.08644894
+protein_to_mass,partial_rho,E,0.08894605
+rna_to_protein,coordinates_plus_residual,A+B,0.56834814
+rna_to_protein,coordinates_plus_residual,D,0.65405424
+rna_to_protein,partial_rho,A+B,0.71408821
+rna_to_protein,partial_rho,D,0.77044210
