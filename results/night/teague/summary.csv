@@ -1,0 +1,5 @@
+date,hours,forecast_n,ok,branch,interrupted,unregistered,ambiguous,outside_history,nonfinite,verified_ok,registered_ok,final_cells,registered_final,history_final
+210827,2,1509,310,23,116,43,0,1017,0,153,1327,2007,1860,417
+210827,4,1241,262,21,93,32,0,833,0,122,1095,2007,1860,417
+220928,2,656,249,47,40,15,0,305,0,102,554,1020,943,369
+220928,4,468,192,34,22,7,0,213,0,90,405,1020,943,369
