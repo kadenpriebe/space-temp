@@ -1,0 +1,16 @@
+variant,mode,family,width,parameter,steps,mae
+selected,snapshot,moments,64,0.1,1600,0.583013237774
+linear,snapshot,ridge,0,0.1,0,0.630567819062
+neural,snapshot,moments,64,0.1,1600,0.583013237774
+selected,spatial,moments,64,0.1,1600,0.545829456871
+linear,spatial,ridge,0,0.1,0,0.587754252224
+neural,spatial,moments,64,0.1,1600,0.545829456871
+selected,two,moments,64,0.1,1600,0.565862201417
+linear,two,ridge,0,0.1,0,0.613256764808
+neural,two,moments,64,0.1,1600,0.565862201417
+selected,cell,ordered,64,0.1,1600,0.546579039536
+linear,cell,ridge,0,0.1,0,0.590150785978
+neural,cell,ordered,64,0.1,1600,0.546579039536
+selected,scrambled,ordered,64,0.1,1600,0.545699444659
+linear,scrambled,ridge,0,0.1,0,0.587700573457
+neural,scrambled,ordered,64,0.1,1600,0.545699444659
