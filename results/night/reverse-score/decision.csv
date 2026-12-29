@@ -1,0 +1,13 @@
+method,rank_score,hits,lost,min_rank_gain,fewest_field_wins,min_hit_gain,worst_field_gain,rank_pass,choice_pass,test,mode
+00_06_12_18,0.22920055,2,8,-0.01309867,1,0,-1,False,False,210827,consecutive
+burst_direct,0.24229922,2,8,0.00000000,0,0,0,False,False,210827,consecutive
+current,0.24194596,1,8,-0.00035326,0,-1,-1,False,False,210827,consecutive
+00_06_12_18,0.23521751,3,6,0.03699426,4,0,-1,True,False,210827,current_cells
+burst_direct,0.18920682,3,4,-0.00901643,0,0,0,False,False,210827,current_cells
+current,0.19822325,1,6,0.00000000,0,-2,-1,False,False,210827,current_cells
+00_06_12_18,0.25828401,1,6,0.10180664,4,0,0,True,False,220928,consecutive
+burst_direct,0.13027239,1,8,-0.02620497,0,0,0,False,False,220928,consecutive
+current,0.15647736,1,7,0.00000000,0,0,0,False,False,220928,consecutive
+00_06_12_18,0.32685423,4,0,0.03647024,3,0,0,False,False,220928,current_cells
+burst_direct,0.24030950,4,4,-0.05007449,0,0,0,False,False,220928,current_cells
+current,0.29038399,4,3,0.00000000,0,0,0,False,False,220928,current_cells

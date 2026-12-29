@@ -1,0 +1,7 @@
+mode,test,schedules,ranking,choice,joint
+current_cells,210827,495,459,16,16
+current_cells,220928,495,302,140,118
+current_cells,both,495,296,12,11
+consecutive,210827,495,44,2,0
+consecutive,220928,495,396,94,81
+consecutive,both,495,41,1,0
