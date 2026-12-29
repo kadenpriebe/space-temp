@@ -12,10 +12,10 @@ The [plan](night-relative-plan.md) defined the primary model before fitting. It 
 | Cap values at training limits | 0.14309 | **0.14293** | 0.21140 | 0.21351 | 0.22148 | 0.42197 |
 | Relative depth only | 0.14983 | 0.14544 | 0.20439 | 0.20408 | 0.21103 | 0.43572 |
 | Relative spacing only | 0.14325 | 0.14522 | 0.21000 | 0.21270 | 0.22165 | 0.42548 |
-| **Both relative** | 0.15016 | 0.14741 | 0.19931 | 0.20066 | 0.20776 | 0.43628 |
+| **Both relative** | 0.15016 | 0.14740 | 0.19931 | 0.20066 | 0.20776 | 0.43628 |
 | Both standardized by movie | 0.14736 | 0.14426 | 0.19991 | 0.19995 | 0.20539 | 0.43560 |
-| Both relative, linear only | 0.15043 | 0.14754 | 0.19524 | 0.19716 | 0.20484 | 0.43388 |
-| Both relative, shuffled training errors | 0.16205 | 0.17010 | 0.18881 | 0.18760 | 0.19287 | 0.42126 |
+| Both relative, linear only | 0.15043 | 0.14754 | 0.19524 | 0.19716 | 0.20484 | 0.43389 |
+| Both relative, shuffled training errors | 0.16205 | 0.17009 | 0.18881 | 0.18760 | 0.19287 | 0.42126 |
 
 The relative model missed the original movie goal of 0.14148, passed the date limit of 0.15135 and failed the transfer criterion. A single within-movie shuffle of training errors even outperformed it on every additional weighting. The geometry rule is not reliable enough to recommend for a new recording.
 
