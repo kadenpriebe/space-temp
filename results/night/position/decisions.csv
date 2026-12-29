@@ -1,0 +1,7 @@
+study,contrast,gain,minimum,positive,masks,margin,passed
+sprox,placement,0.13562560,0.11015489,124,128,0.00200000,True
+sprox,rna_at_same_sites,0.45317016,0.43120837,128,128,0.01000000,True
+tonsil,placement,0.06237774,0.05050687,100,128,0.00200000,True
+tonsil,rna_at_same_sites,0.31949463,0.30933076,128,128,0.01000000,True
+lymph_node,placement,0.02954621,0.02369388,83,128,0.00200000,True
+lymph_node,rna_at_same_sites,0.13880476,0.12091666,125,128,0.01000000,True
