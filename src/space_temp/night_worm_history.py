@@ -87,6 +87,11 @@ def challenges(obs):
         pairs[even] = even.reshape(-1, 2)[:, ::-1].ravel()
     swapped = obs.copy()
     swapped[PAST] = obs.loc[pairs, PAST].to_numpy()
+    # Update every representation of the older reading, including the fixed
+    # forecast. Otherwise the simple average silently keeps the real history.
+    swapped["two"] = (swapped.persistence + swapped.prior) / 2
+    if "older" in swapped:
+        swapped["older"] = swapped.prior
     variants = [obs, swapped]
     for order in itertools.permutations(PAST[1:]):
         if list(order) != PAST[1:]:

@@ -66,3 +66,7 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m space_temp.night_worm_history
 ```
 
 [Code](../src/space_temp/night_worm_history.py) · [Tests](../tests/test_night_worm_history.py) · [Summary](../results/night/worm-history/summary.csv) · [Dates](../results/night/worm-history/dates.csv) · [Embryos](../results/night/worm-history/movies.csv) · [Training choices](../results/night/worm-history/selections.csv)
+
+### Check on the swapped-history control
+
+The audit found that the simple two-reading average had kept its original value when the starting readings were swapped. Recomputing that average after each swap raises its error from 0.77703 to 0.82680. Only the swap column for this control changed. All fitted forecasts, model choices and unmodified errors were unchanged.

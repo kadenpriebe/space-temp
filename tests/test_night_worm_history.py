@@ -24,6 +24,7 @@ def observations():
                     "center": 0.0,
                     "iqr": 1.0,
                     "persistence": now,
+                    "older": past[0],
                     "two": (now + past[0]) / 2,
                     "shrink": now / 2,
                     "neighbors": now / 2 + 0.1,
@@ -95,8 +96,13 @@ class WormHistoryTests(unittest.TestCase):
         for j, idx in enumerate(groups):
             view = variants.iloc[idx].reset_index(drop=True)
             pd.testing.assert_frame_equal(
-                orig.drop(columns=h.PAST), view.drop(columns=h.PAST)
+                orig.drop(columns=h.PAST + ["two", "older"]),
+                view.drop(columns=h.PAST + ["two", "older"]),
             )
+            np.testing.assert_array_equal(view.older, view.prior)
+            np.testing.assert_allclose(view.two, (view.persistence + view.prior) / 2)
+            if j == 1:
+                self.assertFalse(np.array_equal(view.two, orig.two))
             if j >= 2:
                 np.testing.assert_array_equal(orig.prior, view.prior)
                 np.testing.assert_allclose(
