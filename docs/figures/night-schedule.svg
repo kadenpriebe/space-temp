@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 354" width="960" height="354" role="img" aria-labelledby="title desc" font-family="DejaVu Sans, sans-serif">
+<title id="title">How many past readings help forecast an embryo reporter?</title>
+<desc id="desc">In the EPIC movies, predicting four and eight frames ahead, five readings gave similar average errors to seventeen. A trained model using one reading had higher errors. The study used the same tracking information to identify nuclei.</desc>
+<rect width="960" height="354" rx="16" fill="#f7faf9"/>
+<rect x="16" y="157" width="928" height="55" rx="7" fill="#deeee9"/>
+<path d="M189 93H595M617 93H913M908 88L913 93L908 98" stroke="#83999e" stroke-width="1.4" fill="none"/>
+<path d="M606 57V273" stroke="#81979b" stroke-width="1.3" stroke-dasharray="4 5"/>
+<path d="M24 276H936" stroke="#cbd9d8" stroke-width="1.2"/>
+<text x="30" y="38" fill="#163644" font-size="25" font-weight="700" text-anchor="start">How much history did the model need?</text>
+<text x="930" y="37" fill="#476370" font-size="17" font-weight="400" text-anchor="end">EPIC  /  30 reporter genes</text>
+<text x="29" y="79" fill="#476370" font-size="17" font-weight="400" text-anchor="start">Readings</text>
+<text x="190" y="79" fill="#476370" font-size="16" font-weight="400" text-anchor="start">16 frames ago</text>
+<text x="584" y="79" fill="#476370" font-size="16" font-weight="400" text-anchor="end">Now</text>
+<text x="700" y="79" fill="#476370" font-size="17" font-weight="600" text-anchor="middle">4 ahead</text>
+<text x="856" y="79" fill="#476370" font-size="17" font-weight="600" text-anchor="middle">8 ahead</text>
+<text x="29" y="132" fill="#163644" font-size="20" font-weight="500" text-anchor="start">One</text>
+<path d="M198 125H582" stroke="#b5c8c9" stroke-width="1.6"/>
+<circle cx="582" cy="125" r="6" fill="#163644"/>
+<circle cx="558" cy="125" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="534" cy="125" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="510" cy="125" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="486" cy="125" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="462" cy="125" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="438" cy="125" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="414" cy="125" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="390" cy="125" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="366" cy="125" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="342" cy="125" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="318" cy="125" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="294" cy="125" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="270" cy="125" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="246" cy="125" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="222" cy="125" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="198" cy="125" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<text x="700" y="133" fill="#163644" font-size="22" font-weight="500" text-anchor="middle">0.6628</text>
+<text x="856" y="133" fill="#163644" font-size="22" font-weight="500" text-anchor="middle">0.8267</text>
+<text x="29" y="192" fill="#087463" font-size="20" font-weight="700" text-anchor="start">Five</text>
+<path d="M198 185H582" stroke="#b5c8c9" stroke-width="1.6"/>
+<circle cx="582" cy="185" r="6" fill="#087463"/>
+<circle cx="558" cy="185" r="6" fill="#087463"/>
+<circle cx="534" cy="185" r="6" fill="#087463"/>
+<circle cx="510" cy="185" r="6" fill="#087463"/>
+<circle cx="486" cy="185" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="462" cy="185" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="438" cy="185" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="414" cy="185" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="390" cy="185" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="366" cy="185" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="342" cy="185" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="318" cy="185" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="294" cy="185" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="270" cy="185" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="246" cy="185" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="222" cy="185" r="3.1" stroke="#94aeb1" stroke-width="1.2" fill="#f7faf9"/>
+<circle cx="198" cy="185" r="6" fill="#087463"/>
+<text x="700" y="193" fill="#087463" font-size="22" font-weight="700" text-anchor="middle">0.6231</text>
+<text x="856" y="193" fill="#087463" font-size="22" font-weight="700" text-anchor="middle">0.7349</text>
+<text x="29" y="252" fill="#163644" font-size="20" font-weight="500" text-anchor="start">Seventeen</text>
+<path d="M198 245H582" stroke="#b5c8c9" stroke-width="1.6"/>
+<circle cx="582" cy="245" r="6" fill="#163644"/>
+<circle cx="558" cy="245" r="6" fill="#163644"/>
+<circle cx="534" cy="245" r="6" fill="#163644"/>
+<circle cx="510" cy="245" r="6" fill="#163644"/>
+<circle cx="486" cy="245" r="6" fill="#163644"/>
+<circle cx="462" cy="245" r="6" fill="#163644"/>
+<circle cx="438" cy="245" r="6" fill="#163644"/>
+<circle cx="414" cy="245" r="6" fill="#163644"/>
+<circle cx="390" cy="245" r="6" fill="#163644"/>
+<circle cx="366" cy="245" r="6" fill="#163644"/>
+<circle cx="342" cy="245" r="6" fill="#163644"/>
+<circle cx="318" cy="245" r="6" fill="#163644"/>
+<circle cx="294" cy="245" r="6" fill="#163644"/>
+<circle cx="270" cy="245" r="6" fill="#163644"/>
+<circle cx="246" cy="245" r="6" fill="#163644"/>
+<circle cx="222" cy="245" r="6" fill="#163644"/>
+<circle cx="198" cy="245" r="6" fill="#163644"/>
+<text x="700" y="253" fill="#163644" font-size="22" font-weight="500" text-anchor="middle">0.6229</text>
+<text x="856" y="253" fill="#163644" font-size="22" font-weight="500" text-anchor="middle">0.7270</text>
+<text x="29" y="307" fill="#476370" font-size="17" font-weight="400" text-anchor="start">A solid dot marks a reading. The model predicts brightness in a tracked nucleus.</text>
+<text x="29" y="334" fill="#476370" font-size="17" font-weight="400" text-anchor="start">Columns show average forecast error. Lower is better. Timing varied by movie.</text>
+</svg>

@@ -8,19 +8,28 @@ Imagine two cells in an **organoid**, a tiny 3D tissue grown in a lab. At hour 4
 
 Space-Temp tests whether a cell’s neighbors, its past and the molecules it contains can help us predict what it will do next. The practical goal is to help a scientist decide whether to **measure another molecule, look somewhere else or come back later**.
 
-The goal is to extend [CONCERT](#the-model-i-want-to-build), a model of how cells respond to changes in their surroundings, into a **multimodal, spatiotemporal model**. That means combining different kinds of measurements across space and time. We test parts of that idea separately using public data from human tonsils, mouse organoids and vascular chips.
+The goal is to extend [CONCERT](#the-model-i-want-to-build), a model of how cells respond to changes in their surroundings, into a **multimodal, spatiotemporal model**. That means combining different kinds of measurements across space and time. The public datasets each cover part of that problem. Our tests keep the samples separate. No single model here has observed a living organoid’s RNA, proteins and images together over time.
 
 [See the model search and controls](docs/search.md) · [Run the experiments](#run-the-experiments) · [Browse the results](results/) · [See the datasets](#space-temp-atlas)
+
+## What did we learn from the two cells?
+
+We [tested the drawing](docs/night-matched.md). We paired cells with similar brightness at hour 4 but different starting points. Averaging two readings picked the brighter cell at hour 8 about **73%** of the time, versus **48%** using only the latest reading. Then two problems appeared.
+
+- We could score just **24 of 149 pairs** in the first three movies. Often one or both cells disappeared from the tracking record.
+- In ten additional movies the advantage shrank to **one percentage point**. Giving every pair the same weight reversed the result.
+
+The next question is what a second image actually buys. It might reveal a change, or just give a less noisy estimate of how bright the cell already was.
 
 ## Five questions guide the project
 
 | Question | What we learned so far |
 | --- | --- |
-| Can one kind of measurement predict another? | [Two studies](#why-start-with-human-tonsils) let us test RNA → protein and protein → chemical signals separately. |
-| Can a model work in a new lab? | [Combining two labs](#can-the-model-work-in-a-new-lab) helped on the original data. The result depended heavily on how we processed the measurements. |
-| Do nearby cells help? | [Real neighbors beat shuffled ones](#can-the-model-work-in-a-new-lab) by a small margin on the tonsil maps. |
-| Does a sample’s past help predict its future? | [Averaging three readings](#does-the-past-help-predict-the-future) beat using the latest reading in all three organoid movies. |
-| Can a model choose the next measurement? | [Planning a batch](#what-should-the-instrument-measure-next) beat random sampling most clearly when we lacked a reference donor. Waiting for each result added little. |
+| Can one kind of measurement predict another? | In human stem cells, [earlier signaling](docs/night-visit.md) helped rank later protein stains. In a separate experiment, a [live signal predicted RNA](docs/night-transcript-score.md) only weakly. |
+| Can a model work in a new lab? | [Testing a different assay](docs/night-paired.md) exposed large errors. Adding [15 local measurements](docs/night-blend.md) helped on two tonsil sections. |
+| Do nearby cells help? | Neighbors helped locate [broad tissue regions](docs/night-align.md). Much of the fine variation remained hard to predict. |
+| Does a sample’s past help predict its future? | [Five readings](docs/night-atlas-score.md) improved forecasts for 27 of 30 embryo reporters. Predicting [which cells would change rank](docs/night-change.md) was much harder. |
+| Can a model choose the next measurement? | [Planning around the region of interest](docs/night-boundary.md) helped. Waiting for each measurement before planning the next added little. |
 
 ## Why start with human tonsils?
 
@@ -37,7 +46,7 @@ We tested the two arrows separately. Each study had two donors. We trained on on
 
 **Reading the scores.** Sort the locations from weakest to strongest signal. Spearman correlation tells us how closely the predicted order matches the measured order. A score of 1 means perfect agreement and 0 means the rankings show no overall agreement. The table gives the median score across targets.
 
-**What changed in the [model search](docs/search-links.md)?** Averaging five models raised the RNA-to-protein score to **0.706**. The protein-to-ion score reached 0.329, but using only image coordinates scored **0.508**. We need to understand that spatial pattern before drawing conclusions about the chemistry.
+**What changed in the [model search](docs/search-links.md)?** Averaging five models raised the RNA-to-protein score to **0.706**. [Learning how to combine predictions](docs/night-stack.md) reached **0.710** on those same two donors. With a [larger RNA panel](docs/night-rna.md), a separate model reached 0.740. That model needed 128 genes instead of 22. The protein-to-ion score reached 0.329, but using only image coordinates scored **0.508**. We need to understand that spatial pattern before drawing conclusions about the chemistry.
 
 **Could we predict a chemical map from RNA alone?** We would need RNA and chemical measurements at matching locations in the same specimen to check that prediction. A single molecule can produce several ion signals, so 189 signals need not mean 189 different metabolites.
 
@@ -87,7 +96,19 @@ We tested on one whole movie at a time. The error is relative to each movie’s 
 
 The simple average beat the latest reading in all three movies and matched the fitted model to three decimal places. The [model search](docs/search-time.md) reduced error to **0.149**. In a separate [timing test](docs/search-cadence.md), two well-spaced readings with geometry performed about as well as 21. We already knew the tracks from the full movies, and only 56 of 170 positions had usable tracks through hour 8.
 
-[Forecast design and limitations](docs/temporal.md) · [Scores by movie](results/temporal/temporal.csv)
+A [geometry correction](docs/night-curvature.md) reached 0.143, then lost to simple averaging on additional movies. In a [second forecast](docs/night-return.md) about eight hours later, a correction learned from each movie’s past helped relative to earlier errors from other dates. The latest reading alone still beat the planned model.
+
+[Forecast design and limitations](docs/temporal.md) · [Scores by movie](results/temporal/temporal.csv) · [Ten additional movies](docs/night-holdout.md) · [How weighting changes the answer](docs/night-weighting.md)
+
+### How often should we come back?
+
+Worm embryos gave us a larger test. In each movie a fluorescent signal reports on one gene. We trained on 85 genes, set aside 30 more, and compared what the same type of model could do with different numbers of images from each movie. The model also had tracking information.
+
+![One, five or seventeen readings in the same embryo. Five readings gave similar average errors to seventeen when predicting four and eight frames ahead.](docs/figures/night-schedule.svg)
+
+In this [earlier-stage comparison](docs/night-anchor-score.md), five readings captured **99%** of the improvement from seventeen at four frames ahead, and **92%** at eight. The gain varied too much across genes to conclude that five can reliably replace seventeen. Five evenly spaced readings worked slightly better than the five shown.
+
+**Can we predict a different molecule later?** In [human stem-cell movies](docs/night-visit.md), the cells we could follow from hour 24 to a later protein stain gave an encouraging result. Adding four earlier reporter images to ordinary tracking and a current image raised the average correlation from 0.290 to 0.385. Restricting the analysis to uninterrupted tracks changed the comparison. In that smaller set the dense history scored 0.332 and five readings scored 0.222. The experiment involved just two test wells.
 
 <details>
 <summary><strong>When did extra history fail to help?</strong> A separate six-chip RNA pilot</summary>
@@ -116,7 +137,7 @@ In the proposed model, each **encoder** translates one kind of measurement into 
 
 | Capability | What CONCERT provides | Space-Temp direction |
 | --- | --- | --- |
-| Spatial context | A summary of neighboring cells | **Tested** with protein maps |
+| Spatial context | A summary of neighboring cells | **Tested** with protein maps and a [recurrent organoid forecast](docs/night-sequence.md) |
 | Response to an intervention | Predicts how gene activity changes | Reproduce the full baseline before adding new inputs |
 | Time | Reconstructs missing time points | Compare with forecasts from the same sample’s past |
 | Multiple measurement types | Spatial gene expression as the main prediction target | Combine RNA, proteins, chemical signals and imaging |
@@ -126,7 +147,7 @@ In the proposed model, each **encoder** translates one kind of measurement into 
 <details>
 <summary>Where the proposed changes fit in the CONCERT code</summary>
 
-Only the first row is implemented here. The other rows show where the proposed changes would fit.
+The first row is the piece of CONCERT used here. The other rows describe possible changes to upstream code. The standalone forecasting and sampling experiments test those ideas separately.
 
 | Starting point | Current use or proposed change |
 | --- | --- |
@@ -148,7 +169,9 @@ We [replayed this experiment](docs/search-sampling.md) on existing maps. Each st
 
 Without a reference donor, a planned batch scored **0.674** against **0.631** for random sampling. A [model trained on another donor](docs/search-calibration.md) scored **0.720** before seeing any new protein readings. Adding 15 planned sites brought that to **0.726**. Waiting for each result offered no clear gain over choosing the whole batch at once. These are average rank correlations across protein signals on two donors.
 
-[See the scorecard, controls and next test](docs/search.md)
+A [follow-up on 256 new masks](docs/night-boundary.md) asked which region the user wanted to predict. At 15 sites, aiming the plan at that region scored **0.72508**, versus **0.71588** for general coverage. Updating a ranking-based plan after every reading scored just 0.00015 above its fixed version. These masks reuse the same two donors.
+
+[See the first model search and controls](docs/search.md)
 
 ## Space-Temp Atlas
 
@@ -164,7 +187,7 @@ This guide highlights studies from researchers on six of the [15 teams funded by
 | Fei Chen, on Alex Shalek’s team · [Slide-tags](https://singlecell.broadinstitute.org/single_cell/study/SCP2169/slide-tags-snrna-seq-on-human-tonsil) | RNA from individually located tonsil cell nuclei | **Candidate** · Check whether predicted patterns follow tissue anatomy |
 | Molly Stevens · [3D Raman imaging](https://zenodo.org/records/18661874) | Chemical maps of fixed neural organoids at different ages | **Candidate** · Estimate deeper signals from surface measurements |
 
-The [SpatialGlue tonsil sections](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263617) and [Kok et al. organoid movies](https://zenodo.org/records/21320892) come from two additional studies. We keep each study’s samples and coordinates separate.
+The [SpatialGlue tonsil sections](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263617) and [Kok et al. organoid movies](https://zenodo.org/records/21320892) come from two additional studies. We keep each study’s samples and coordinates separate. The longitudinal comparisons also use [EPIC worm embryos](docs/night-epic.md), [human stem-cell movies with registered protein stains](docs/night-teague.md) and [single cells with matched live signaling and RNA](docs/night-transcript.md).
 
 ## Run the experiments
 
