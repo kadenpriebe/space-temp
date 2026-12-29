@@ -1,0 +1,9 @@
+mask,arm,rho
+region,no_sites,0.71988957
+region,paired,0.72429912
+region,shuffle_panels,0.70943643
+region,shuffle_residuals,0.71846569
+scattered,no_sites,0.72014217
+scattered,paired,0.72811110
+scattered,shuffle_panels,0.70958372
+scattered,shuffle_residuals,0.71874510

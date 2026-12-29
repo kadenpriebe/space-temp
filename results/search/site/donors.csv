@@ -1,0 +1,17 @@
+mask,arm,donor,rho
+region,no_sites,A+B,0.68331266
+region,no_sites,D,0.75646648
+region,paired,A+B,0.68972153
+region,paired,D,0.75887670
+region,shuffle_panels,A+B,0.67321989
+region,shuffle_panels,D,0.74565297
+region,shuffle_residuals,A+B,0.68179409
+region,shuffle_residuals,D,0.75513730
+scattered,no_sites,A+B,0.69888947
+scattered,no_sites,D,0.74139487
+scattered,paired,A+B,0.70873624
+scattered,paired,D,0.74748595
+scattered,shuffle_panels,A+B,0.68719182
+scattered,shuffle_panels,D,0.73197561
+scattered,shuffle_residuals,A+B,0.69745229
+scattered,shuffle_residuals,D,0.74003790
