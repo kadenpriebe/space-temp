@@ -1,6 +1,6 @@
 # Distance flagged bad corrections on all ten additional movies
 
-**The new rule reduced forecast error on each of the ten extra organoid movies compared with the old geometry correction. A simple average of two readings still beat it on eight.** On the original three movies the new rule made each forecast worse in the movie split. It missed the [original target](night-plan.md).
+**The new rule reduced forecast error on each of the ten extra organoid movies compared with the old geometry correction. A simple average of two readings still beat it on eight.** When we held out one original movie at a time, the new rule raised the mean error in each of the three movies. It missed the [original target](night-plan.md).
 
 The model starts with average brightness at hours 0 and 4. It learns an adjustment for imaging depth and change in distance to the nearest measured position. For tracks far from the training examples in those two measurements, the [new rule](https://github.com/kadenpriebe/space-temp/commit/3137885f1238332eae5f2dd6e5b4ef791d8c56bb) shrinks the adjustment toward zero. All tracks get a forecast. These recordings were already familiar.
 

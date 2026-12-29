@@ -8,6 +8,8 @@ This comparison asks how to spend a data collection budget. We changed which mov
 
 For each test date, take one movie from each of two other dates. Try every such combination. Fit separately each time, score it and average the errors. Each date pair receives one vote. Movies sharing a training date divide that date's weight. For the one-movie test, use one date at a time and divide its weight in the same way.
 
+For the simplest learned correction, subtract the two-reading prediction from the observed future brightness on each training track. Average these signed differences within each training movie, then give the movies equal weight. Add that single number to each new forecast.
+
 The numbers are mean absolute errors in units of the hour 4 median. Lower is better. The first three columns give test dates equal weight. The final column gives each scored track equal weight.
 
 | Forecast | All 7 dates | Ablation, 4 dates | Ablation plus palbociclib, 3 dates | All 126 tracks |
@@ -18,17 +20,17 @@ The numbers are mean absolute errors in units of the hour 4 median. Lower is bet
 | **Two movies, same condition** | **0.19452** | 0.24052 | 0.13320 | 0.19444 |
 | Two movies, other condition | 0.18576 | 0.22236 | 0.13696 | 0.19530 |
 | Two movies, original group | 0.22553 | 0.25647 | 0.18429 | 0.23503 |
-| Two matched movies, add only the average error | 0.19135 | 0.23382 | 0.13473 | 0.18498 |
+| Two matched movies, add only the mean signed error | 0.19135 | 0.23382 | 0.13473 | 0.18498 |
 
 The second matched movie improved the score on five of seven dates. The matched pair beat all three planned alternatives together on **two of seven dates**, below the required four. It missed the required 5% improvement and lost to the two-reading average in both conditions. Even the direction of the comparison with the other condition changed when we weighted tracks equally.
 
-A post hoc check showed how much a single date mattered. If we drop rnd384, which has nine scored tracks, the pair beats averaging by 0.00166. Dropping any other date leaves it behind. We keep all seven dates in the result.
+A post hoc check showed how much a single date mattered. If we leave rnd384 and its nine scored tracks out of the test-date average while keeping the training sets fixed, the pair beats averaging by 0.00166. Dropping any other date leaves it behind. We keep all seven dates in the result.
 
 ## What if we used all the other movies?
 
 These additional comparisons change the amount and mix of training data. The table excludes every movie from the test date and uses date-level averages over the same seven test dates.
 
-| Training pool | Geometry adjustment | Add only the mean training error |
+| Training pool | Geometry adjustment | Add only the mean signed error |
 | --- | ---: | ---: |
 | Three original movies | 0.21628 | 0.18826 |
 | All available movies from the same condition | 0.18469 | 0.18710 |
