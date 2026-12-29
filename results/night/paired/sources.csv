@@ -1,0 +1,10 @@
+filename,url,sha256,bytes
+stonsil.tar,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE304nnn/GSE304749/suppl/GSE304749_RAW.tar,25e18f9d3c4e34e5e8ba78dd5cc19b86b87a971672cfb276f21f7af1afe8254c,190351360
+GSM8195495_A1_TNSL.h5ad,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8195nnn/GSM8195495/suppl/GSM8195495_A1_TNSL.h5ad,730925e7389dd061adc6ad3d96d5bbb95e5314984c207acc593f43676c0492eb,314841978
+GSM8195499_A1_TNSL_Protein.h5ad,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8195nnn/GSM8195499/suppl/GSM8195499_A1_TNSL_Protein.h5ad,36bb9bc1ef2d8c4b54ae1b7dd3d55738c1e8015bd30d0fa8ddb06f2e271ae8f2,1416844
+GSM8195497_D1_TNSL.h5ad,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8195nnn/GSM8195497/suppl/GSM8195497_D1_TNSL.h5ad,5de74dd8c6470ff94b222670426c09a7e636ce33034615bc40a501b090bef03e,328044441
+GSM8195501_D1_TNSL_Protein.h5ad,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8195nnn/GSM8195501/suppl/GSM8195501_D1_TNSL_Protein.h5ad,1e5f4e29c7789d78e0ec4912d37706b5bd42e114dfded695b1a0038719b3fff4,1467076
+GSM8195494_A1_LN.h5ad,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8195nnn/GSM8195494/suppl/GSM8195494_A1_LN.h5ad,afa373498a0787c6025844ffded564c7d338515d0c7f51c59e43b7562090645a,253482054
+GSM8195498_A1_LN_Protein.h5ad,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8195nnn/GSM8195498/suppl/GSM8195498_A1_LN_Protein.h5ad,5cb467c05c0878b7034e6748b8bd7f1ab8a3c44436f37ae1510a9dbaa6852574,1124072
+GSM8195496_D1_LN.h5ad,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8195nnn/GSM8195496/suppl/GSM8195496_D1_LN.h5ad,fc70286671c1bd03d6d087d113151a67add53a70b53d49fac7dd8c47713d5d61,241161866
+GSM8195500_D1_LN_Protein.h5ad,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8195nnn/GSM8195500/suppl/GSM8195500_D1_LN_Protein.h5ad,0429b563804c7738b413f0f4d1c8e9641017f9439c411145a66465215730d629,1086492

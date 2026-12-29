@@ -1,0 +1,15 @@
+tissue,model,rho,within_tile
+lymph_node,direct,0.11770004,0.11189247
+lymph_node,direct_ridge,0.06698386,0.06125879
+lymph_node,direct_smooth,0.16806916,0.10226108
+lymph_node,four,0.20464215,0.12798816
+lymph_node,local,0.16560213,0.11402805
+lymph_node,multiscale,0.22079486,0.12278366
+lymph_node,omit_matched,0.19471027,0.10463924
+tonsil,direct,0.17504218,0.16624252
+tonsil,direct_ridge,0.22546400,0.10334552
+tonsil,direct_smooth,0.22408474,0.21910496
+tonsil,four,0.33463800,0.24308114
+tonsil,local,0.28933083,0.18629774
+tonsil,multiscale,0.36293079,0.25801765
+tonsil,omit_matched,0.27164723,0.20898012
