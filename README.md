@@ -2,7 +2,7 @@
 
 **How much can we predict about a living tissue from a few measurements? What should we measure next?**
 
-Imagine two cells in an **organoid**, a tiny 3D tissue grown in a lab. At hour 4, both give off the same amount of fluorescent light. One has been getting brighter. The other has been fading. **Will they still look alike four hours later?**
+Imagine two cells in an **organoid**, a tiny 3D tissue grown in a lab. At hour 4, they give off about the same amount of fluorescent light. Four hours earlier, one was much brighter than the other. **Will they still look alike four hours later?**
 
 ![Illustration of two cells in one organoid. Their signals rise and fall to the same value at hour four. Their values at hour eight are unknown.](docs/figures/two-histories.svg)
 
@@ -17,7 +17,7 @@ The goal is to extend [CONCERT](#the-model-i-want-to-build), a model of how cell
 We [tested the drawing](docs/night-matched.md). We paired cells with similar brightness at hour 4 but different starting points. Averaging two readings picked the brighter cell at hour 8 about **73%** of the time, versus **48%** using only the latest reading. Then two problems appeared.
 
 - We could score just **24 of 149 pairs** in the first three movies. Often one or both cells disappeared from the tracking record.
-- In ten additional movies the advantage shrank to **one percentage point**. Giving every pair the same weight reversed the result.
+- In a set of ten additional movies, nine had scorable pairs. The advantage shrank to **one percentage point** when we weighted recording groups equally. Giving every pair the same weight reversed the result.
 
 The next question is what a second image actually buys. It might reveal a change, or just give a less noisy estimate of how bright the cell already was.
 
@@ -27,7 +27,9 @@ Suppose a microscope can keep following only **three cell families in each field
 
 ![Five images spaced across a day found eight high-ISL1 families versus four with a late burst or just the latest reporter image. Requiring every member to have an outcome left four versus three.](docs/figures/night-slots.svg)
 
-The advantage [shrank when we counted incomplete families](docs/night-members.md). We then switched training and test dates and checked 495 schedules against the current image and a burst of five images. Of the 110 schedules that [ranked families better for this exact outcome](docs/night-agreement.md) on both dates, only 11 also passed the three-slot selection rule. The two dates are familiar and the limit of three slots is hypothetical.
+The advantage [shrank when we required a result for every family member](docs/night-members.md). When we reversed the training and test dates, the same spaced schedule found **2 of 12**, versus **3 of 12** for the burst. We had already used the earlier date to choose those times.
+
+We also checked 495 schedules against the current image and a burst of five images. Of the 110 schedules that [ranked families better for this exact outcome](docs/night-agreement.md) on both dates, only 11 also passed the three-slot selection rule. The two dates are familiar and the limit of three slots is hypothetical.
 
 [Reproduce this study with one command](docs/night-replay.md) · [See the original targets and what missed](docs/night-scorecard.md)
 

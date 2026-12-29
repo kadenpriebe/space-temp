@@ -16,7 +16,9 @@ These are the [direct measurements](night-burst.md) from two wells on the 2022 t
 
 ## Did the advantage travel?
 
-We switched the training and test dates and checked **all 495 schedules** with one current reading and four earlier ones on a two-hour grid. Each count below requires the same schedule to clear the rule in both directions, against the current image and a five-image burst. These schedules share images and outcomes.
+When we trained on 2022 and tested on 2021, the [same four earlier visits](../results/night/reverse-score/grid.csv) gave a better average rank correlation than the burst, 0.304 versus 0.189. But they found **two hits in 12 slots**, one fewer than the burst. This reversal is exploratory because the times were selected using 2021. The [fixed six-hour schedule](night-reverse.md) tied the burst for hits on both dates.
+
+We checked **all 495 schedules** with one current reading and four earlier ones on a two-hour grid. Each count below requires the same schedule to clear the rule in both directions, against the current image and a five-image burst. These schedules share images and outcomes.
 
 | Question | Schedules passing on both dates |
 | --- | ---: |
