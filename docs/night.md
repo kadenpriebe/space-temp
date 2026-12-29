@@ -63,6 +63,11 @@ None of the [three development targets](night-plan.md) passed. These goals were 
 
 First identify a choice a scientist has to make **before** an endpoint assay is available. If the only goal is the final stain and the choice can wait, that assay may be sufficient.
 
-For a real three-slot decision, fix the success threshold and budget before a new series of recordings. Compare ordinary tracking, the current reporter image, a late burst and spaced images on independent culture dates. Log choices before follow-up. Count every lost slot. Track imaging time, costs and damage. The useful result would be more successful choices than the best cheaper option, consistently across new dates and worth the additional cost.
+The replay calls a family a hit relative to the entire stained field. If only three families are measured, that reference disappears. A prospective test needs either a blinded field-wide endpoint or an independently calibrated threshold. Include the cost of that reference.
+
+1. **Does the information help?** On the same fully recorded fields, hide earlier readings from one model. Compare tracking alone, a current image, a late burst and spaced readings. Log each choice before revealing outcomes. All models see cells with the same imaging exposure.
+2. **Does the acquisition schedule help?** On independent culture dates, randomize which images are actually taken. Count usable positives per microscope hour, including failed slots. Track damage, overall marker prevalence and whether skipping images really frees another slot.
+
+A gain in the first test alone could mean the added information was too costly to use. A gain only in the second could mean imaging itself affected the cells. Set the smallest worthwhile gain before looking at new outcomes. Even a repeatable gain would leave a separate question about which part of the workflow needs new hardware.
 
 The datasets come from separate experiments. None tracks a living organoid’s RNA, proteins and images together. They motivate a test of repeated measurements. They leave open the value of a combined instrument and of a full multimodal extension of [CONCERT](../README.md#the-model-i-want-to-build).
