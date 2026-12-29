@@ -45,8 +45,13 @@ def inputs(name, xy, signal, code, span, mode):
         q = np.column_stack((q, base.standardize(log) * np.sqrt(12)))
     if mode == "cell":
         return Map(name, tensor(q), (None, None))
-    pairs = {"short": ((6, 0.69), (20, 1.45)), "long": ((16, 1.35), (60, 3.10))}
-    dist, idx = cKDTree(xy).query(xy, k=min(len(xy), 61))
+    pairs = {
+        "short": ((6, 0.69), (20, 1.45)),
+        "long": ((16, 1.35), (60, 3.10)),
+        "extended": ((32, 2.0), (160, 5.50)),
+    }
+    neighbors = 161 if span == "extended" else 61
+    dist, idx = cKDTree(xy).query(xy, k=min(len(xy), neighbors))
     dist = dist[:, 1:] / np.median(dist[:, 1])
     idx = idx[:, 1:]
     if mode == "shuffled":
@@ -137,13 +142,13 @@ def choose(grid, k=5):
     return ordered.drop_duplicates("config").head(k)
 
 
-def source_task(field_set, index):
-    spec = CONFIGS[index]
+def source_task(field_set, index, configs=CONFIGS, checks=CHECKS):
+    spec = configs[index]
     blocks = base.inner_fields(field_set)
     scores = {}
     for i, g in enumerate(blocks):
         train = blocks[:i] + blocks[i + 1 :]
-        output = learn(train, [(g.name, g.xy, g.x)], spec)
+        output = learn(train, [(g.name, g.xy, g.x)], spec, checks=checks)
         for step, pred in output.items():
             scores.setdefault(step, []).append(base.spearman(pred[0], ranks(g.y)))
     rows = []
