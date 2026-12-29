@@ -61,8 +61,8 @@ def estimates(train, query):
     return out
 
 
-def check(folds, folder):
-    cohort.verify(folds, folder, PRIMARY)
+def check(folds, folder, primary=PRIMARY):
+    cohort.verify(folds, folder, primary)
     previous = pd.read_csv(folder / "curvature/folds.csv")
 
     def original(f):
