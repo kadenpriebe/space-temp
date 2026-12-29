@@ -1,0 +1,4 @@
+against,overall,A+B,D,passed
+original,-0.00554708,0.01640447,-0.00412764,False
+basic,-0.00502305,0.00258379,-0.00840164,False
+single_gene,-0.00082045,0.00263890,0.00412750,False
