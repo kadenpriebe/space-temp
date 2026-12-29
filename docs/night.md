@@ -1,0 +1,56 @@
+# When is another measurement worth taking?
+
+**Earlier images can improve a forecast. They helped much less consistently when we had to decide which cells to keep following.** That distinction matters for Space-Temp, a project testing which measurements a future tissue model would actually need.
+
+[Check the 21 primary methods](night-scorecard.md) · [Reproduce the three-slot study](night-replay.md) · [Browse experiments by question](night-index.md)
+
+## A decision we can replay
+
+Imagine a microscope that can follow only three cell families in each field after hour 24. Which families should it follow to find a strong signal for the protein ISL1 later?
+
+In [public movies of human stem cells](night-teague.md), we can replay that decision. Group related cells by their earliest observed ancestor. Train on one recording date and predict the other. Let each model choose three families in each of six microscope fields. Only then look at the later stain. A hit requires the family's average relative ISL1 rank to reach 0.75. An untraceable family still costs a slot.
+
+![In the 2022 recording, five spaced images found eight high-ISL1 families versus four with the current image or a burst. Requiring a link from every eligible member lowered the counts to four versus three.](figures/night-slots.svg)
+
+These are the [direct measurements](night-burst.md) from two wells on the 2022 test date. The spaced schedule was selected using 2021. Every method still needed ordinary tracking. The [same five images summarized over time](night-slots.md) found six hits. Four of the eight direct hits depended on [incomplete families](night-members.md). With uninterrupted tracking, only two direct hits remained, both in one field.
+
+## Did the advantage travel?
+
+We switched the training and test dates and checked **all 495 schedules** with one current reading and four earlier ones on a two-hour grid. Each count below requires the same schedule to clear the rule in both directions, against the current image and a five-image burst. These schedules share images and outcomes.
+
+| Question | Schedules passing on both dates |
+| --- | ---: |
+| Did the model [rank individual cells better](night-reverse.md) across three protein stains? | 296 / 495 |
+| Did it [rank families better](night-agreement.md) against the exact ISL1 hit flag? | 110 / 495 |
+| Did it find at least two more hits per date without losing a hit in any field? | 12 / 495 |
+| Did it both rank the hit flag better and pass the three-slot test? | **11 / 495** |
+
+The ranking rule required an average gain of 0.030 in within-field Spearman correlation and improvement in a strict majority of fields. The selection rule sets a different bar. Among the 110 schedules that ranked the hit flag better, **47 lost hits** against at least one control on one date. [Training directly on useful outcomes](night-yield.md), including families lost to follow-up, also failed to give consistent gains. Both dates are familiar. The capacity limit was simulated.
+
+## What did the other experiments show?
+
+| Data | What improved | What limits the claim |
+| --- | --- | --- |
+| [Worm embryos](night-atlas-score.md) | Five images reduced brightness forecast error by 5.83% versus a trained snapshot, improving 27 of 30 held-out reporter genes. | [Rank changes](night-change.md) were much harder. [Simulated recording errors](night-null.md) could mimic predictable changes even when true brightness stayed fixed. |
+| [Limited repeats](night-dim.md) | Following the brightest quarter gave the best average error at that budget. | It missed every nucleus entering that quarter from below by definition. Reserving slots for the lower group helped those entrants but increased overall error by 5.77%. |
+| [Mouse intestinal organoids](night-curvature.md) | Geometry improved the four-hour forecast on three original movies. | On ten additional movies, the simple average of two readings had lower error. Only 56 of 112 original eligible tracks had an outcome. |
+| [Fixed human tissue](night-position.md) | Aiming at a known region helped with 15 protein sites. RNA and a trained reference improved estimates even at the same locations. | [15 targeted sites beat 30 general sites](night-budget.md) on the original tonsils but lost on both external tissues. These are static spatial maps. |
+| [Live signaling and later RNA](night-transcript-score.md) | A signaling movie weakly predicted a panel of 100 genes at 150 minutes. | Average rank correlation was 0.095, close to 0.092 from a single history-calibrated level. |
+
+## What missed the original goals?
+
+None of the [three development targets](night-plan.md) passed. These goals were fixed separately from the exploratory studies above. The [scorecard](night-scorecard.md) records each primary method, including failures.
+
+| Development target | Closest primary result | Required result |
+| --- | --- | --- |
+| [Protein signals from RNA](night-consensus.md) | 0.71185 median correlation, up from 0.70607 | At least 0.72107 and improve both donors |
+| [Organoid forecast](night-curvature.md) | Error 0.14289 by movie and 0.14404 by date | At most 0.14148 and 0.15135 |
+| [Sequential feedback](night-boundary.md) | Gains of 0.00196 scattered and 0.00812 regional against the same predictor | At least 0.010 for both, plus the reference comparison |
+
+## What would justify a new measurement system?
+
+First identify a choice a scientist has to make **before** an endpoint assay is available. If the only goal is the final stain and the choice can wait, that assay may be sufficient.
+
+For a real three-slot decision, fix the success threshold and budget before a new series of recordings. Compare ordinary tracking, the current reporter image, a late burst and spaced images on independent culture dates. Log choices before follow-up. Count every lost slot. Track imaging time, costs and damage. The useful result would be more successful choices than the best cheaper option, consistently across new dates and worth the additional cost.
+
+The datasets come from separate experiments. None tracks a living organoid’s RNA, proteins and images together. They motivate a test of repeated measurements. They leave open the value of a combined instrument and of a full multimodal extension of [CONCERT](../README.md#the-model-i-want-to-build).

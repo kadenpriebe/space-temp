@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="424" viewBox="0 0 960 424" role="img" aria-labelledby="title desc" font-family="DejaVu Sans, sans-serif">
+<title id="title">Which families did each schedule find?</title>
+<desc id="desc">For 18 selections in six fields, the current image and a late burst each found four high-ISL1 families. Five spaced readings found eight. Requiring follow-up of every member lowers the counts to three, three and four.</desc>
+<rect width="960" height="424" rx="16" fill="#f7faf9"/>
+<text x="27" y="39" fill="#163644" font-size="26" font-weight="700" text-anchor="start">Three choices in each microscope field</text>
+<text x="931" y="38" fill="#496572" font-size="16" font-weight="400" text-anchor="end">Human stem cells  /  2022</text>
+<text x="28" y="71" fill="#496572" font-size="18" font-weight="400" text-anchor="start">At hour 24, choose families expected to have a strong ISL1 stain later.</text>
+<rect x="16" y="254" width="927" height="68" rx="8" fill="#deeee9"/>
+<path d="M244 111H491" stroke="#9fb5b6" stroke-width="1.4"/>
+<text x="367" y="104" fill="#496572" font-size="16" font-weight="700" text-anchor="middle">Well 1</text>
+<path d="M513 111H760" stroke="#9fb5b6" stroke-width="1.4"/>
+<text x="636" y="104" fill="#496572" font-size="16" font-weight="700" text-anchor="middle">Well 2</text>
+<text x="280" y="134" fill="#496572" font-size="15" font-weight="400" text-anchor="middle">F1</text>
+<text x="367" y="134" fill="#496572" font-size="15" font-weight="400" text-anchor="middle">F2</text>
+<text x="454" y="134" fill="#496572" font-size="15" font-weight="400" text-anchor="middle">F3</text>
+<text x="549" y="134" fill="#496572" font-size="15" font-weight="400" text-anchor="middle">F4</text>
+<text x="636" y="134" fill="#496572" font-size="15" font-weight="400" text-anchor="middle">F5</text>
+<text x="723" y="134" fill="#496572" font-size="15" font-weight="400" text-anchor="middle">F6</text>
+<text x="28" y="131" fill="#496572" font-size="16" font-weight="700" text-anchor="start">SMAD4 images</text>
+<text x="811" y="122" fill="#496572" font-size="16" font-weight="700" text-anchor="middle">Hits</text>
+<text x="896" y="108" fill="#496572" font-size="15" font-weight="700" text-anchor="middle">If all</text>
+<text x="896" y="127" fill="#496572" font-size="15" font-weight="700" text-anchor="middle">linked</text>
+<path d="M502 116V317M855 95V318" fill="none" stroke="#c4d4d2" stroke-width="1.1"/>
+<text x="28" y="161" fill="#163644" font-size="19" font-weight="700" text-anchor="start">Current image</text>
+<text x="28" y="183" fill="#496572" font-size="15" font-weight="400" text-anchor="start">Hour 24</text>
+<circle cx="257" cy="163" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="280" cy="163" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="303" cy="163" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="344" cy="163" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="367" cy="163" r="8.6" fill="#fff" stroke="#a56931" stroke-width="1.5"/>
+<path d="M362 168l10-10" stroke="#a56931" stroke-width="1.8"/>
+<circle cx="390" cy="163" r="8.6" fill="#fff" stroke="#a56931" stroke-width="1.5"/>
+<path d="M385 168l10-10" stroke="#a56931" stroke-width="1.8"/>
+<circle cx="431" cy="163" r="8.6" fill="#087d6a" stroke="#087d6a" stroke-width="1.5"/>
+<path d="M427 163l3 3 5-6" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="454" cy="163" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="477" cy="163" r="8.6" fill="#fff" stroke="#a56931" stroke-width="1.5"/>
+<path d="M472 168l10-10" stroke="#a56931" stroke-width="1.8"/>
+<circle cx="526" cy="163" r="8.6" fill="#087d6a" stroke="#087d6a" stroke-width="1.5"/>
+<path d="M522 163l3 3 5-6" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="549" cy="163" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="572" cy="163" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="613" cy="163" r="8.6" fill="#087d6a" stroke="#087d6a" stroke-width="1.5"/>
+<path d="M609 163l3 3 5-6" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="636" cy="163" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="659" cy="163" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="700" cy="163" r="8.6" fill="#087d6a" stroke="#087d6a" stroke-width="1.5"/>
+<path d="M696 163l3 3 5-6" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="723" cy="163" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="746" cy="163" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<text x="811" y="171" fill="#163644" font-size="25" font-weight="700" text-anchor="middle">4</text>
+<text x="896" y="171" fill="#163644" font-size="25" font-weight="700" text-anchor="middle">3</text>
+<text x="28" y="224" fill="#163644" font-size="19" font-weight="700" text-anchor="start">Five in a burst</text>
+<text x="28" y="246" fill="#496572" font-size="15" font-weight="400" text-anchor="start">Final 40 minutes</text>
+<circle cx="257" cy="226" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="280" cy="226" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="303" cy="226" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="344" cy="226" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="367" cy="226" r="8.6" fill="#fff" stroke="#a56931" stroke-width="1.5"/>
+<path d="M362 231l10-10" stroke="#a56931" stroke-width="1.8"/>
+<circle cx="390" cy="226" r="8.6" fill="#fff" stroke="#a56931" stroke-width="1.5"/>
+<path d="M385 231l10-10" stroke="#a56931" stroke-width="1.8"/>
+<circle cx="431" cy="226" r="8.6" fill="#087d6a" stroke="#087d6a" stroke-width="1.5"/>
+<path d="M427 226l3 3 5-6" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="454" cy="226" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="477" cy="226" r="8.6" fill="#fff" stroke="#a56931" stroke-width="1.5"/>
+<path d="M472 231l10-10" stroke="#a56931" stroke-width="1.8"/>
+<circle cx="526" cy="226" r="8.6" fill="#087d6a" stroke="#087d6a" stroke-width="1.5"/>
+<path d="M522 226l3 3 5-6" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="549" cy="226" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="572" cy="226" r="8.6" fill="#fff" stroke="#a56931" stroke-width="1.5"/>
+<path d="M567 231l10-10" stroke="#a56931" stroke-width="1.8"/>
+<circle cx="613" cy="226" r="8.6" fill="#087d6a" stroke="#087d6a" stroke-width="1.5"/>
+<path d="M609 226l3 3 5-6" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="636" cy="226" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="659" cy="226" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="700" cy="226" r="8.6" fill="#087d6a" stroke="#087d6a" stroke-width="1.5"/>
+<path d="M696 226l3 3 5-6" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="723" cy="226" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="746" cy="226" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<text x="811" y="234" fill="#163644" font-size="25" font-weight="700" text-anchor="middle">4</text>
+<text x="896" y="234" fill="#163644" font-size="25" font-weight="700" text-anchor="middle">3</text>
+<text x="28" y="287" fill="#163644" font-size="19" font-weight="700" text-anchor="start">Five spaced</text>
+<text x="28" y="309" fill="#496572" font-size="15" font-weight="400" text-anchor="start">Hours 2, 14, 16, 20, 24</text>
+<circle cx="257" cy="289" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="280" cy="289" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="303" cy="289" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="344" cy="289" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="367" cy="289" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="390" cy="289" r="8.6" fill="#fff" stroke="#a56931" stroke-width="1.5"/>
+<path d="M385 294l10-10" stroke="#a56931" stroke-width="1.8"/>
+<circle cx="431" cy="289" r="8.6" fill="#087d6a" stroke="#087d6a" stroke-width="1.5"/>
+<path d="M427 289l3 3 5-6" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="454" cy="289" r="8.6" fill="#087d6a" stroke="#087d6a" stroke-width="1.5"/>
+<path d="M450 289l3 3 5-6" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="477" cy="289" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="526" cy="289" r="8.6" fill="#087d6a" stroke="#087d6a" stroke-width="1.5"/>
+<path d="M522 289l3 3 5-6" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="549" cy="289" r="8.6" fill="#087d6a" stroke="#087d6a" stroke-width="1.5"/>
+<path d="M545 289l3 3 5-6" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="572" cy="289" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="613" cy="289" r="8.6" fill="#087d6a" stroke="#087d6a" stroke-width="1.5"/>
+<path d="M609 289l3 3 5-6" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="636" cy="289" r="8.6" fill="#087d6a" stroke="#087d6a" stroke-width="1.5"/>
+<path d="M632 289l3 3 5-6" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="659" cy="289" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<circle cx="700" cy="289" r="8.6" fill="#087d6a" stroke="#087d6a" stroke-width="1.5"/>
+<path d="M696 289l3 3 5-6" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="723" cy="289" r="8.6" fill="#087d6a" stroke="#087d6a" stroke-width="1.5"/>
+<path d="M719 289l3 3 5-6" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="746" cy="289" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<text x="811" y="297" fill="#076b5d" font-size="25" font-weight="700" text-anchor="middle">8</text>
+<text x="896" y="297" fill="#076b5d" font-size="25" font-weight="700" text-anchor="middle">4</text>
+<circle cx="36" cy="349" r="8.6" fill="#087d6a" stroke="#087d6a" stroke-width="1.5"/>
+<path d="M32 349l3 3 5-6" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="53" y="355" fill="#496572" font-size="16" font-weight="400" text-anchor="start">High ISL1</text>
+<circle cx="207" cy="349" r="8.6" fill="#869ba6" stroke="#869ba6" stroke-width="1.5"/>
+<text x="224" y="355" fill="#496572" font-size="16" font-weight="400" text-anchor="start">Below threshold</text>
+<circle cx="432" cy="349" r="8.6" fill="#fff" stroke="#a56931" stroke-width="1.5"/>
+<path d="M427 354l10-10" stroke="#a56931" stroke-width="1.8"/>
+<text x="449" y="355" fill="#496572" font-size="16" font-weight="400" text-anchor="start">No linked result</text>
+<text x="931" y="355" fill="#163644" font-size="16" font-weight="700" text-anchor="end">18 choices per row</text>
+<text x="28" y="389" fill="#163644" font-size="16" font-weight="400" text-anchor="start">Each dot is one selected family. Counts are grouped within each field.</text>
+<text x="28" y="411" fill="#163644" font-size="16" font-weight="400" text-anchor="start">The last column counts a hit only if every eligible family member had a linked result.</text>
+</svg>
