@@ -1,0 +1,8 @@
+hour,status,margin_both,both_wells,markers_won,dense,timing,pairing,spatial,consecutive_start
+6,below,0.06345660,True,2,True,False,False,False,False
+12,below,0.01869970,False,3,False,False,False,False,False
+18,below,0.01804346,False,3,False,True,False,True,False
+24,crossing,0.08007086,True,3,False,True,True,False,False
+30,below,0.12094296,False,3,False,False,True,False,False
+36,below,0.13841707,True,3,True,False,True,True,False
+40,below,0.06575233,False,3,True,True,True,True,False
