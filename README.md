@@ -10,7 +10,7 @@ Space-Temp tests whether a cell’s neighbors, its past and the molecules it con
 
 The goal is to extend [CONCERT](#the-model-i-want-to-build), a model of how cells respond to changes in their surroundings, into a **multimodal, spatiotemporal model**. That means combining different kinds of measurements across space and time. The public datasets each cover part of that problem. Our tests keep the samples separate. No single model here has observed a living organoid’s RNA, proteins and images together over time.
 
-[See the model search and controls](docs/search.md) · [Run the experiments](#run-the-experiments) · [Browse the results](results/) · [See the datasets](#space-temp-atlas)
+[Read the main findings](docs/night.md) · [Check the 21 methods](docs/night-scorecard.md) · [Run the experiments](#run-the-experiments) · [Browse studies](docs/night-index.md) · [See the datasets](#space-temp-atlas)
 
 ## What did we learn from the two cells?
 
@@ -20,6 +20,16 @@ We [tested the drawing](docs/night-matched.md). We paired cells with similar bri
 - In ten additional movies the advantage shrank to **one percentage point**. Giving every pair the same weight reversed the result.
 
 The next question is what a second image actually buys. It might reveal a change, or just give a less noisy estimate of how bright the cell already was.
+
+## Would a better forecast change what we do?
+
+Suppose a microscope can keep following only **three cell families in each field**. We used human stem-cell movies to replay that decision. At hour 24 the model had to choose families likely to show a strong signal for a protein called ISL1 later.
+
+![Five images spaced across a day found eight high-ISL1 families versus four with a late burst or just the latest reporter image. Requiring every member to have an outcome left four versus three.](docs/figures/night-slots.svg)
+
+The advantage [shrank when we counted incomplete families](docs/night-members.md). We then switched training and test dates and checked 495 schedules against the current image and a burst of five images. Of the 110 schedules that [ranked families better for this exact outcome](docs/night-agreement.md) on both dates, only 11 also passed the three-slot selection rule. The two dates are familiar and the limit of three slots is hypothetical.
+
+[Reproduce this study with one command](docs/night-replay.md) · [See the original targets and what missed](docs/night-scorecard.md)
 
 ## Five questions guide the project
 
@@ -46,7 +56,7 @@ We tested the two arrows separately. Each study had two donors. We trained on on
 
 **Reading the scores.** Sort the locations from weakest to strongest signal. Spearman correlation tells us how closely the predicted order matches the measured order. A score of 1 means perfect agreement and 0 means the rankings show no overall agreement. The table gives the median score across targets.
 
-**What changed in the [model search](docs/search-links.md)?** Averaging five models raised the RNA-to-protein score to **0.706**. [Learning how to combine predictions](docs/night-stack.md) reached **0.710** on those same two donors. With a [larger RNA panel](docs/night-rna.md), a separate model reached 0.740. That model needed 128 genes instead of 22. The protein-to-ion score reached 0.329, but using only image coordinates scored **0.508**. We need to understand that spatial pattern before drawing conclusions about the chemistry.
+**What changed in the [model search](docs/search-links.md)?** Averaging five models raised the RNA-to-protein score to **0.706**. [Combining the graph and other predictions](docs/night-consensus.md) reached **0.712** on those same two donors, short of the 0.721 target. The 22 inputs use total RNA across the full transcriptome for normalization. With a [larger RNA panel](docs/night-rna.md), a separate model reached 0.740. That model needed 128 genes instead of 22. The protein-to-ion score reached 0.329, but using only image coordinates scored **0.508**. We need to understand that spatial pattern before drawing conclusions about the chemistry.
 
 **Could we predict a chemical map from RNA alone?** We would need RNA and chemical measurements at matching locations in the same specimen to check that prediction. A single molecule can produce several ion signals, so 189 signals need not mean 189 different metabolites.
 
@@ -94,7 +104,7 @@ We tested on one whole movie at a time. The error is relative to each movie’s 
 | Learn how to weight those three readings | 0.158 |
 | Learn from those readings and nearby cells | 0.162 |
 
-The simple average beat the latest reading in all three movies and matched the fitted model to three decimal places. The [model search](docs/search-time.md) reduced error to **0.149**. In a separate [timing test](docs/search-cadence.md), two well-spaced readings with geometry performed about as well as 21. We already knew the tracks from the full movies, and only 56 of 170 positions had usable tracks through hour 8.
+The simple average beat the latest reading in all three movies and matched the fitted model to three decimal places. The [model search](docs/search-time.md) reduced error to **0.149**. In a separate [timing test](docs/search-cadence.md), two well-spaced readings with geometry performed about as well as 21. We already knew the tracks from the full movies, and only 56 of 170 positions had usable tracks through hour 8. In the follow-up tests, 112 of those 170 positions met the input requirements at hour 4 and 56 had a scorable outcome.
 
 A [geometry correction](docs/night-curvature.md) reached 0.143, then lost to simple averaging on additional movies. In a [second forecast](docs/night-return.md) about eight hours later, a correction learned from each movie’s past helped relative to earlier errors from other dates. The latest reading alone still beat the planned model.
 
@@ -108,7 +118,7 @@ Worm embryos gave us a larger test. In each movie a fluorescent signal reports o
 
 In this [earlier-stage comparison](docs/night-anchor-score.md), five readings captured **99%** of the improvement from seventeen at four frames ahead, and **92%** at eight. The gain varied too much across genes to conclude that five can reliably replace seventeen. Five evenly spaced readings worked slightly better than the five shown.
 
-**Can we predict a different molecule later?** In [human stem-cell movies](docs/night-visit.md), the cells we could follow from hour 24 to a later protein stain gave an encouraging result. Adding four earlier reporter images to ordinary tracking and a current image raised the average correlation from 0.290 to 0.385. Restricting the analysis to uninterrupted tracks changed the comparison. In that smaller set the dense history scored 0.332 and five readings scored 0.222. The experiment involved just two test wells.
+**Can we predict a different molecule later?** In [human stem-cell movies](docs/night-visit.md), the cells we could follow from hour 24 to a later protein stain gave an encouraging result. Adding four earlier reporter images to ordinary tracking and a current image raised the average correlation from 0.290 to 0.385. Restricting the analysis to uninterrupted tracks changed the comparison. In that smaller set the dense history scored 0.332 and five readings scored 0.222. The experiment involved just two test wells. Using the [four earlier readings directly](docs/night-burst.md) instead of interpolating them reached 0.402 in the original comparison and 0.279 with uninterrupted tracks.
 
 <details>
 <summary><strong>When did extra history fail to help?</strong> A separate six-chip RNA pilot</summary>
@@ -171,7 +181,9 @@ Without a reference donor, a planned batch scored **0.674** against **0.631** fo
 
 A [follow-up on 256 new masks](docs/night-boundary.md) asked which region the user wanted to predict. At 15 sites, aiming the plan at that region scored **0.72508**, versus **0.71588** for general coverage. Updating a ranking-based plan after every reading scored just 0.00015 above its fixed version. These masks reuse the same two donors.
 
-[See the first model search and controls](docs/search.md)
+When we [tested a different assay](docs/night-budget.md), 15 targeted sites still improved on 15 general sites. They fell behind 30 general sites on both external tissues. Even [without an RNA map](docs/night-position.md), aiming at the region helped. When RNA was available, it helped most by improving predictions at the same sites.
+
+[First model search and controls](docs/search.md) · [All study notes](docs/night-index.md)
 
 ## Space-Temp Atlas
 
@@ -191,7 +203,9 @@ The [SpatialGlue tonsil sections](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi
 
 ## Run the experiments
 
-Use Python 3.12. A CPU is enough. The tests use small synthetic examples and require no research data.
+Use Python 3.12. A CPU is enough. The tests use small examples and published summary tables. They require no raw research data.
+
+To [check the three original targets](docs/night-scorecard.md) before installing dependencies, run `python src/space_temp/night_scorecard.py` from the repository root.
 
 ```sh
 git clone --branch experiments/metric-search https://github.com/kadenpriebe/space-temp.git
