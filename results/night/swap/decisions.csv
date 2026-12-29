@@ -1,0 +1,3 @@
+model,vs_current,vs_current_wells,vs_current_markers,vs_current_families,vs_current_closer,vs_current_consecutive,vs_local,vs_local_wells,vs_local_markers,vs_local_families,vs_local_closer,vs_local_consecutive,primary,robust
+ordered,0.08007086,2,3,0.13513760,0.04410042,0.17591368,0.21088631,2,3,0.23124002,0.08706308,0.37459085,pass,pass
+selected5,0.09482634,2,3,0.19386698,0.05586599,0.06514043,0.18945691,2,3,0.31903967,0.04929287,0.19940084,pass,pass
