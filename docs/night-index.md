@@ -31,9 +31,9 @@ The left column opens a study or result. A plan states the comparisons for that 
 | --- | --- |
 | [A forecast has to change a decision](night-slots.md) | [Plan](night-slots-plan.md) · [Forecasts](night-slots-fit.md) |
 | [Does a five-image burst give the same answer?](night-burst.md) | [Plan](night-burst-plan.md) · [Forecasts](night-burst-fit.md) |
-| [Would we still choose spaced images if every family member mattered?](night-members.md) | Included in study |
+| [Would we still choose spaced images if every family member mattered?](night-members.md) | Post hoc check |
 | [Better rankings often failed to buy better choices](night-reverse.md) | [Plan](night-reverse-plan.md) · [Forecasts](night-reverse-fit.md) |
-| [Does a better ranking help choose three families?](night-agreement.md) | Included in study |
+| [Does a better ranking help choose three families?](night-agreement.md) | Post hoc check |
 | [Did training for the decision improve it?](night-yield.md) | [Plan](night-yield-plan.md) · [Forecasts](night-yield-fit.md) |
 
 ## Mouse organoids and transfer
@@ -115,3 +115,4 @@ The left column opens a study or result. A plan states the comparisons for that 
 | [When do 15 well-placed readings beat 30 spread across a tissue?](night-budget.md) | [Plan](night-budget-plan.md) |
 | [Is measuring closer to a hidden region enough?](night-distance.md) | [Plan](night-distance-plan.md) |
 | [Where should we measure if we have no RNA map?](night-position.md) | [Plan](night-position-plan.md) |
+| [After measuring five sites, do we need to wait for every new result?](night-port.md) | [Plan](night-port-plan.md) |
