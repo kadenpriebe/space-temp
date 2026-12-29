@@ -20,12 +20,16 @@ RULES = [*SIMPLE, *MODELS, "selected5_local"]
 KEY = ["movie", "well", "root"]
 
 
-def priorities(meta, forecasts, rules=RULES):
+def priorities(meta, forecasts, rules=RULES, expected=t.TEST):
     if not meta.columns.isin(
         ["date", "movie", "well", "cell", "root", "donor", "visible"]
     ).all():
         raise ValueError("Unexpected cutoff metadata")
-    if set(meta.date) != {t.TEST} or meta.duplicated(["movie", "cell"]).any():
+    if (
+        expected not in t.FIELDS
+        or set(meta.date) != {expected}
+        or meta.duplicated(["movie", "cell"]).any()
+    ):
         raise ValueError("Expected unique held-out cells")
     inputs = meta[KEY].copy()
     for name in rules:
