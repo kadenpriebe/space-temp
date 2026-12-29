@@ -1,0 +1,3 @@
+source_donor,episodes,candidate_actions,round_two_decisions,uniform,label_free,learned,mixed
+D,2048,655360,10240,0.00090675,0.00180836,0.00199411,0.00111510
+A+B,1024,327680,5120,0.00059671,0.00110391,0.00138024,0.00095106
