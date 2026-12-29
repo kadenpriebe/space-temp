@@ -1,0 +1,7 @@
+test,against,overall,A+B,D,passed
+goal,original,-0.01841241,-0.02379063,-0.01404061,False
+covariance,identity,-0.00241194,-0.03694543,-0.00446846,False
+covariance,unadjusted,-0.01113387,-0.04130396,-0.00089979,False
+covariance,rotated,-0.00087886,-0.03492910,-0.00554425,False
+scale,one_band,0.07008945,0.04953917,0.10607123,True
+scale,shuffled,0.08327964,0.07049014,0.10526481,True
