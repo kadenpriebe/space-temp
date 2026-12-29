@@ -4,7 +4,7 @@
 
 https://github.com/user-attachments/assets/b34ec7a2-c289-4aa2-a849-51e4cdc84d84
 
-[Watch in HD with chapters · 18:29](https://space-temp-video.kaden-priebe.chatgpt.site/) · [Worked example](docs/figures/cell-194132.png) · [Research guide](RESEARCH.md)
+Unmute for narration · [HD video with chapters · 18:29](https://space-temp-video.kaden-priebe.chatgpt.site/) · [Worked example](docs/figures/cell-194132.png) · [Research guide](RESEARCH.md)
 
 ## Follow one cell
 
