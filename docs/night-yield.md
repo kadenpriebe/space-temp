@@ -25,7 +25,7 @@ The [plan](night-yield-plan.md) required two additional hits and no loss in any 
 | Uninterrupted | 0 | 0 | 0 |
 | Every eligible family member has a result | 34 | 0 | 0 |
 
-The selection bar is demanding at these small budgets. The model also changes aggregation and adds family size, so a difference cannot be attributed solely to the label. Both dates and all endpoints are familiar. These are comparisons within one study, with correlated schedules and a hypothetical capacity limit.
+Under the all-member rule, both 2021 short-history controls yielded zero hits. This made the timing comparison easier to pass. The selection bar is demanding at these small budgets. The family model fits squared error for each binary outcome. The three-slot budget enters when selecting times and evaluating choices. The model also changes aggregation and adds family size, so a difference cannot be attributed solely to the label. Both dates and all endpoints are familiar. These are comparisons within one study, with correlated schedules and a hypothetical capacity limit.
 
 ## Reproduce
 
