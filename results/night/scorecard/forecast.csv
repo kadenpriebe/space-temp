@@ -1,0 +1,10 @@
+study,method,movie,date,passed
+time,robust_blend,0.15035226,0.14673454,False
+sequence,sequence,0.20765956,0.20626636,False
+reliability,reliable_geometry,0.16786380,0.17282716,False
+curvature,curved,0.14289182,0.14404368,False
+relative,relative,0.15016165,0.14740464,False
+adapt,practice,0.14573703,0.14512515,False
+contrast,contrast,0.14485305,0.14984401,False
+robust,robust,0.14956048,0.14686922,False
+scale,proportional,0.14608209,0.14363478,False

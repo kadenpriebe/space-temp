@@ -1,0 +1,5 @@
+study,method,original_scattered_same,original_scattered_reference,original_region_same,original_region_reference,fresh_scattered_same,fresh_scattered_reference,fresh_region_same,fresh_region_reference,passed
+policy,feedback,0.00077617,0.00396782,-0.00054717,-0.00062303,0.00092233,0.00390732,-0.00035914,-0.00032919,False
+learn,learned,0.00040996,0.01195798,0.00120936,0.00285035,0.00005167,0.01161712,0.00026144,0.00295093,False
+boundary,feedback,0.00195506,0.01350309,0.00812136,0.00976234,0.00250111,0.01384966,0.00918711,0.01164332,False
+pairplan,feedback,0.00188794,0.01343596,0.00774072,0.00938171,0.00186187,0.01338685,0.01012020,0.01254370,False
