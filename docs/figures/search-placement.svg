@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="356" viewBox="0 0 1000 356" role="img" aria-labelledby="title desc">
+  <title id="title">How much does planning the next ten sites help?</title>
+  <desc id="desc">Five initial random sites are followed by ten random or ten planned sites per image. Replacing random with planned raises mean Spearman by 0.04225 without a reference and 0.00103 with a reference and quarter correction.</desc>
+  <rect width="1000" height="356" rx="14" fill="#f5f8fa"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#102e3d">
+    <text x="32" y="43" font-size="25" font-weight="bold">How much does planning the next ten sites help?</text>
+    <text x="32" y="75" font-size="17" fill="#415868">Each image starts with five random protein readings and a complete RNA map.</text>
+    <g font-size="14" letter-spacing="1.2" font-weight="bold" fill="#4c6470">
+      <text x="32" y="122">TRAINING DATA</text>
+      <text x="289" y="122">RANDOM</text>
+      <text x="420" y="122">PLANNED</text>
+      <text x="560" y="122">GAIN IN RANK CORRELATION</text>
+    </g>
+    <path d="M32 137H968M32 207H968M32 277H968" stroke="#ccd9e0"/>
+    <path d="M560 145V269" stroke="#9ab1be"/>
+    <path d="M700 145V269M840 145V269" stroke-dasharray="3 3" stroke="#bfd2dc"/>
+    <g font-size="18">
+      <text x="32" y="179" font-weight="bold">New tissue only</text>
+      <text x="32" y="248" font-weight="bold">Plus another donor</text>
+      <text x="292" y="179">0.63136</text><text x="426" y="179">0.67361</text>
+      <text x="292" y="248">0.72518</text><text x="426" y="248">0.72621</text>
+      <path d="M387 173h17m-7 -6 7 6-7 6M387 242h17m-7 -6 7 6-7 6" stroke="#607b8a" stroke-width="1.8" fill="none"/>
+    </g>
+    <rect x="560" y="160" width="295.75" height="26" fill="#097767"/>
+    <rect x="560" y="229" width="7.21" height="26" fill="#097767"/>
+    <g font-size="18" fill="#075d53" font-weight="bold" text-anchor="end">
+      <text x="964" y="179">+0.04225</text><text x="964" y="248">+0.00103</text>
+    </g>
+    <g fill="#4c6470" font-size="16">
+      <text x="32" y="310">Mean Spearman across eight protein estimates, two donors and two ways of hiding test sites.</text>
+      <text x="32" y="335">With a reference donor, the model makes a quarter-strength correction from the new readings.</text>
+    </g>
+  </g>
+</svg>

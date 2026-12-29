@@ -8,9 +8,9 @@ Imagine two cells in an **organoid**, a tiny 3D tissue grown in a lab. At hour 4
 
 Space-Temp tests whether a cell’s neighbors, its past and the molecules it contains can help us predict what it will do next. The practical goal is to help a scientist decide whether to **measure another molecule, look somewhere else or come back later**.
 
-The goal is to extend [CONCERT](#the-model-i-want-to-build), a model of how cells respond to changes in their surroundings, into a **multimodal, spatiotemporal model**. That means combining different kinds of measurements across space and time. So far, three separate experiments test parts of that idea using public data from human tonsils and mouse organoids.
+The goal is to extend [CONCERT](#the-model-i-want-to-build), a model of how cells respond to changes in their surroundings, into a **multimodal, spatiotemporal model**. That means combining different kinds of measurements across space and time. We test parts of that idea separately using public data from human tonsils, mouse organoids and vascular chips.
 
-[Run the experiments](#run-the-experiments) · [Browse the results](results/) · [See the datasets](#space-temp-atlas)
+[See the model search and controls](docs/search.md) · [Run the experiments](#run-the-experiments) · [Browse the results](results/) · [See the datasets](#space-temp-atlas)
 
 ## Five questions guide the project
 
@@ -20,7 +20,7 @@ The goal is to extend [CONCERT](#the-model-i-want-to-build), a model of how cell
 | Can a model work in a new lab? | [Combining two labs](#can-the-model-work-in-a-new-lab) helped on the original data. The result depended heavily on how we processed the measurements. |
 | Do nearby cells help? | [Real neighbors beat shuffled ones](#can-the-model-work-in-a-new-lab) by a small margin on the tonsil maps. |
 | Does a sample’s past help predict its future? | [Averaging three readings](#does-the-past-help-predict-the-future) beat using the latest reading in all three organoid movies. |
-| Can a model choose the next measurement? | [Planned test](#what-should-the-instrument-measure-next) against random and evenly spaced sampling. |
+| Can a model choose the next measurement? | [Planning a batch](#what-should-the-instrument-measure-next) beat random sampling most clearly when we lacked a reference donor. Waiting for each result added little. |
 
 ## Why start with human tonsils?
 
@@ -36,6 +36,8 @@ We tested the two arrows separately. Each study had two donors. We trained on on
 | 8 protein markers → 189 ion signals | 0.309 | **0.319** |
 
 **Reading the scores.** Sort the locations from weakest to strongest signal. Spearman correlation tells us how closely the predicted order matches the measured order. A score of 1 means perfect agreement and 0 means the rankings show no overall agreement. The table gives the median score across targets.
+
+**What changed in the [model search](docs/search-links.md)?** Averaging five models raised the RNA-to-protein score to **0.706**. The protein-to-ion score reached 0.329, but using only image coordinates scored **0.508**. We need to understand that spatial pattern before drawing conclusions about the chemistry.
 
 **Could we predict a chemical map from RNA alone?** We would need RNA and chemical measurements at matching locations in the same specimen to check that prediction. A single molecule can produce several ion signals, so 189 signals need not mean 189 different metabolites.
 
@@ -66,7 +68,7 @@ These are our exploratory scores, averaged over seven markers and two sections. 
 
 **Why did 0.492 fall to 0.175?** We hid each marker after the external lab processed the data. If every reading is divided by a shared total, a hidden protein can still affect the six visible values.
 
-We rescaled just the six visible inputs to check. That also changed how the test data compared with the training data. We can’t tell from the drop how much information, if any, leaked. The next test will use new tissue and hide the target **before** scaling the raw antibody counts.
+We rescaled just the six visible inputs to check. That also changed how the test data compared with the training data. We can’t tell from the drop how much information, if any, leaked. In a [follow-up](docs/search-transfer.md), applying the same six-marker scaling in training and testing raised the new model’s score from 0.166 to 0.354 after tuning. The original 0.505 still leads on the supplied inputs. We still need new tissue with the target hidden **before** scaling raw antibody counts.
 
 [Methods and marker names](docs/benchmarks.md) · [Original scores](results/transfer/) · [Rescaled scores](results/visible-only/)
 
@@ -83,7 +85,7 @@ We tested on one whole movie at a time. The error is relative to each movie’s 
 | Learn how to weight those three readings | 0.158 |
 | Learn from those readings and nearby cells | 0.162 |
 
-The simple average beat the latest reading in all three movies and matched the fitted model to three decimal places. It may just smooth out noise. Does **the order of the readings** add anything? That’s still open. Only 56 of 170 positions had usable tracks through hour 8.
+The simple average beat the latest reading in all three movies and matched the fitted model to three decimal places. The [model search](docs/search-time.md) reduced error to **0.149**. In a separate [timing test](docs/search-cadence.md), two well-spaced readings with geometry performed about as well as 21. We already knew the tracks from the full movies, and only 56 of 170 positions had usable tracks through hour 8.
 
 [Forecast design and limitations](docs/temporal.md) · [Scores by movie](results/temporal/temporal.csv)
 
@@ -100,7 +102,7 @@ In a separate pilot using [Blainey and colleagues’ vascular chips](https://www
 
 The other chips’ average won on all six tests. This required completed experiments under the same condition. The first two rows isolate the value of additional history. Adding days 1 to 3 gave no average improvement.
 
-Each test held out one chip and used 200 genes selected on the training chips. Errors use log-transformed RNA abundance and cannot be compared to the movie scores. This pilot’s code is outside the repository.
+Each test held out one chip and used 200 genes selected on the training chips. Errors use log-transformed RNA abundance and cannot be compared to the movie scores. The [follow-up and code](docs/search-chip.md) show a small average gain from combining other chips with day 4. Earlier readings still gave no gain.
 
 </details>
 
@@ -140,11 +142,13 @@ Only the first row is implemented here. The other rows show where the proposed c
 
 Suppose we can afford **10 more measurements**. Should we spread them evenly, sample randomly or let the model pick the spots where it expects to learn the most?
 
-![Proposed sampling test. All three maps have the same starting spots and hidden scoring locations. Only the ten new readings change.](docs/figures/sampling-test.svg)
+![Illustration of the sampling test. All three maps have the same starting spots and hidden scoring locations. Only the ten new readings change.](docs/figures/sampling-test.svg)
 
-To find out, we’ll hide most of a known tissue map. Each strategy starts with the same visible spots and gets ten more readings. We’ll score predictions on locations that **none of the strategies can see**.
+We [replayed this experiment](docs/search-sampling.md) on existing maps. Each strategy started with a complete RNA map and five random protein readings per section. We kept the same scoring locations hidden from every strategy.
 
-If model-guided sampling consistently reduces error on new tissues at the same cost, it could guide a future Space-Temp instrument. If a regular grid works just as well, we can keep the instrument simpler.
+Without a reference donor, a planned batch scored **0.674** against **0.631** for random sampling. A [model trained on another donor](docs/search-calibration.md) scored **0.720** before seeing any new protein readings. Adding 15 planned sites brought that to **0.726**. Waiting for each result offered no clear gain over choosing the whole batch at once. These are average rank correlations across protein signals on two donors.
+
+[See the scorecard, controls and next test](docs/search.md)
 
 ## Space-Temp Atlas
 
@@ -167,7 +171,7 @@ The [SpatialGlue tonsil sections](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi
 Use Python 3.12. A CPU is enough. The tests use small synthetic examples and require no research data.
 
 ```sh
-git clone https://github.com/kadenpriebe/space-temp.git
+git clone --branch experiments/metric-search https://github.com/kadenpriebe/space-temp.git
 cd space-temp
 python -m venv .venv
 source .venv/bin/activate
