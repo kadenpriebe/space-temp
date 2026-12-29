@@ -143,7 +143,7 @@ def predictions(train, query):
     return output
 
 
-def folds(frame):
+def folds(frame, predictor=predictions):
     source = frame[frame.condition.eq("original") & frame.future.notna()]
     rows = []
     for (name, condition, prefix, date), group in frame.groupby(
@@ -154,7 +154,7 @@ def folds(frame):
             train = source
             if split != "transfer":
                 train = source[~source[split].isin(group[split])]
-            estimates = predictions(train, group.drop(columns="future"))
+            estimates = predictor(train, group.drop(columns="future"))
             y = group.future.to_numpy()
             keep = np.isfinite(y)
             for model, pred in estimates.items():
@@ -212,7 +212,7 @@ def summary(rows):
     return pd.DataFrame(report)
 
 
-def verify(fits, reference):
+def verify(fits, reference, primary=PRIMARY):
     """Ensure both sides reproduce earlier geometry and baseline scores per movie."""
     old = pd.read_csv(reference / "time/folds.csv")
     original = old[
@@ -241,7 +241,7 @@ def verify(fits, reference):
             "Could not reproduce prior forecasts on the same scored tracks"
         )
     windows = pd.read_csv(reference / "sequence/windows.csv").query("begin == 0")
-    by_movie = fits[fits.split.ne("date") & fits.model.eq(PRIMARY)]
+    by_movie = fits[fits.split.ne("date") & fits.model.eq(primary)]
     before = windows.set_index("movie").forecastable.sort_index()
     after = by_movie.set_index("movie").forecasts.sort_index()
     if not before.equals(after):
@@ -264,6 +264,16 @@ def decisions(report):
     }
 
 
+def read(training, data):
+    return pd.concat(
+        [
+            *(movie(training, name) for name in sorted(get_tracks.FILES)),
+            *(movie(data, name) for name in sorted(pm.RECORDINGS)),
+        ],
+        ignore_index=True,
+    )
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--training", type=Path, default=Path("data/tracks"))
@@ -271,13 +281,7 @@ def main():
     parser.add_argument("--results", type=Path, default=Path("results/night"))
     parser.add_argument("--out", type=Path, default=Path("runs/night/reliability"))
     args = parser.parse_args()
-    data = pd.concat(
-        [
-            *(movie(args.training, name) for name in sorted(get_tracks.FILES)),
-            *(movie(args.data, name) for name in sorted(pm.RECORDINGS)),
-        ],
-        ignore_index=True,
-    )
+    data = read(args.training, args.data)
     fits = folds(data)
     verify(fits, args.results)
     report = summary(fits)
