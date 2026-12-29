@@ -1,0 +1,5 @@
+mode,against,hit_gain,min_well,min_omit,hit_gate,rank_gain,min_well_rank,rank_gate
+consecutive,burst_direct,1,0,0,False,0.14834560,0.05527706,True
+consecutive,current,1,0,0,False,0.12214063,0.06768194,True
+current_cells,burst_direct,4,1,3,True,0.16135935,0.14209582,True
+current_cells,current,4,1,3,True,0.11128487,0.07226692,True
