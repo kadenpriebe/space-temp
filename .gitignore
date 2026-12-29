@@ -1,0 +1,38 @@
+# Local data, models and runs
+/data/
+/runs/
+/checkpoints/
+*.h5
+*.hdf5
+*.h5ad
+*.fcs
+*.aut
+*.tar
+*.gz
+*.zip
+*.pt
+*.ckpt
+*.safetensors
+*.part
+
+# Python and local tools
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+.DS_Store
+.idea/
+.vscode/
+
+# Local environment
+.env
+.env.*
+*.pem
+*.key

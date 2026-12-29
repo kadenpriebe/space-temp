@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "space-temp"
+version = "0.1.0"
+description = "Reproducible tests of spatial molecular prediction and short-horizon tissue forecasting"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26,<3",
+    "pandas>=2.1,<3",
+    "scipy>=1.12,<2",
+    "h5py>=3.10,<4",
+    "torch>=2.6,<3",
+]
+
+[project.scripts]
+space-temp-fetch = "space_temp.download:main"
+space-temp-transfer = "space_temp.concert_test:main"
+space-temp-links = "space_temp.links:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+space_temp = ["SHA256SUMS", "EXTERNAL-SHA256SUMS", "LICENSE-CONCERT.txt"]
+
+[tool.ruff]
+extend-exclude = ["src/space_temp/concert_niche.py"]
