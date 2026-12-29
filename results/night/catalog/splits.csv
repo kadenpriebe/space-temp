@@ -1,0 +1,11 @@
+fold,role,genes,movies,forecast_n
+0,train,58,88,15951
+0,evaluate,24,57,10403
+1,train,65,117,21261
+1,evaluate,18,26,4710
+2,train,63,114,20703
+2,evaluate,19,33,5980
+3,train,57,103,18723
+3,evaluate,24,37,6676
+final,train,85,153,27769
+final,evaluate,30,45,8190
