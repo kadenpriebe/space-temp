@@ -1,0 +1,17 @@
+metric,source,model,donor,rho,within
+frequency,observed,local,A+B,0.22176816,0.03792942
+frequency,observed,local,D,0.28554373,0.03615849
+frequency,observed,multiscale,A+B,0.29819530,0.05339023
+frequency,observed,multiscale,D,0.33802062,0.05719730
+frequency,randomized,local,A+B,0.25498907,0.04541796
+frequency,randomized,local,D,0.32205328,0.03722194
+frequency,randomized,multiscale,A+B,0.28950862,0.05172746
+frequency,randomized,multiscale,D,0.37468559,0.05325816
+percentile,observed,local,A+B,0.11584190,0.02612457
+percentile,observed,local,D,0.16159934,0.02356759
+percentile,observed,multiscale,A+B,0.12911738,0.03531266
+percentile,observed,multiscale,D,0.17568338,0.03909227
+percentile,randomized,local,A+B,0.00000462,0.00025173
+percentile,randomized,local,D,-0.00091296,0.00097670
+percentile,randomized,multiscale,A+B,0.00048856,0.00046564
+percentile,randomized,multiscale,D,-0.00112482,-0.00268567

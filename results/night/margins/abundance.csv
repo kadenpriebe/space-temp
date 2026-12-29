@@ -1,0 +1,5 @@
+metric,source,model,rho
+abundance,observed,local,0.62054291
+abundance,observed,multiscale,0.69844632
+abundance,randomized,local,0.62054291
+abundance,randomized,multiscale,0.69844632

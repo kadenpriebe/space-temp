@@ -1,0 +1,4 @@
+section,spots,unchanged_targets,median_total_variation,median_pair_count,median_nonzero_fraction
+A1,3218,25744,0.34271854,1.50000000,0.73446240
+B1,3204,25632,0.34317238,1.00000000,0.67072409
+D1,2665,21320,0.35163339,1.00000000,0.64465291

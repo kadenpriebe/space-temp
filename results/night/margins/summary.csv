@@ -1,0 +1,9 @@
+metric,source,model,rho,within
+frequency,observed,local,0.24494655,0.04165247
+frequency,observed,multiscale,0.30628759,0.06022973
+frequency,randomized,local,0.27133568,0.04205290
+frequency,randomized,multiscale,0.31562719,0.04968487
+percentile,observed,local,0.14317410,0.02422381
+percentile,observed,multiscale,0.15761176,0.03900263
+percentile,randomized,local,0.00048589,0.00000354
+percentile,randomized,multiscale,-0.00128316,-0.00127839
