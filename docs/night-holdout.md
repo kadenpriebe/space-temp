@@ -1,6 +1,6 @@
 # Does a second reading help on new organoid movies?
 
-**The two-reading average narrowly cleared the planned threshold. The conclusion depends on how we group the recordings.** Ten additional movies gave 5.19% less error when we used the first and current reading instead of the current reading alone. Grouping the same movies by date gave 4.79%. Half the movies improved.
+**The two-reading average narrowly cleared the planned threshold. The conclusion depends on how we group the recordings.** Ten additional movies gave 5.19% less error when we used the first and current reading instead of the current reading alone. Grouping the same movies by date gave 4.79%. Half the movies improved. [Giving each scored track equal weight](night-weighting.md) reversed the result, with **8.05% more error** for two readings.
 
 We [recorded the decision rule](night-plan.md), prepared the [cutoff-only inputs](night-perturbations.md), and [committed the prediction fingerprints](night-freeze.md) before using later outcomes. These recordings come from different conditions in the same study. They do not replicate across laboratories.
 
@@ -12,13 +12,15 @@ Predict the brightness of the Axin2 reporter at about hour 8. Time is measured f
 | --- | ---: | ---: | ---: | ---: |
 | Primary, eight filename groups | 5 of 10 | 0.19181 | 0.18186 | **5.19%** |
 | Same recordings, seven date groups | 5 of 10 | 0.19032 | 0.18121 | **4.79%** |
+| Equal weight per movie | 5 of 10 | 0.18472 | 0.18364 | 0.59% |
+| Equal weight per scored track | 5 of 10 | 0.17286 | 0.18677 | −8.05% |
 | Ablation alone | 2 of 6 | 0.21474 | 0.21286 | 0.88% |
 | Ablation with palbociclib | 3 of 4 | 0.15361 | 0.13020 | 15.24% |
 | Separate WKS220 series | 3 of 7 | 0.41621 | 0.42501 | −2.11% |
 
 The original rule required at least a 5% drop in the first row and some improvement in each ablation group. Most of the gain came from the second condition. The conditions were recorded in different years and we cannot attribute the difference to a treatment. The WKS220 series shares a single acquisition code. Two more WKS220 movies lacked usable histories at the cutoff.
 
-For the primary comparison, average errors across tracks in a movie, then across movies for a filename prefix, then across prefixes. We identified a shared date in two differently named groups before looking at later outcomes. The second row combines them. As a further exploratory check, leaving out one prefix at a time gave reductions from **−2.51% to 11.12%**. Dropping rnd384 reversed the average benefit.
+For the primary comparison, average errors across tracks in a movie, then across movies for a filename prefix, then across prefixes. We identified a shared date in two differently named groups before looking at later outcomes. The second row combines them. As a further exploratory check, leaving out one prefix at a time gave reductions from **−2.51% to 11.12%**. Dropping rnd384 reversed the average benefit. Under date weighting, the ablation-only result also reversed, to 0.74% more error.
 
 ## What the controls add
 
