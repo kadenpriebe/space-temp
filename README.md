@@ -29,7 +29,7 @@ Suppose a microscope can keep following only **three cell families in each field
 
 The advantage [shrank when we required a result for every family member](docs/night-members.md). When we reversed the training and test dates, the same spaced schedule found **2 of 12**, versus **3 of 12** for the burst. We had already used the earlier date to choose those times.
 
-We also checked 495 schedules against the current image and a burst of five images. Of the 110 schedules that [ranked families better for this exact outcome](docs/night-agreement.md) on both dates, only 11 also passed the three-slot selection rule. The two dates are familiar and the limit of three slots is hypothetical.
+We also checked 495 schedules against the current image and a burst of five images. In a follow-up analysis, 110 schedules [ranked families better for this exact outcome](docs/night-agreement.md) on both dates. Only 11 of those also passed the three-slot selection rule. The two dates are familiar and the limit of three slots is hypothetical.
 
 [Reproduce this study with one command](docs/night-replay.md) · [See the original targets and what missed](docs/night-scorecard.md)
 
@@ -45,7 +45,7 @@ We also checked 495 schedules against the current image and a burst of five imag
 
 ## Why start with human tonsils?
 
-Two labs measured **eight of the same proteins** in different tonsil samples. The Tay lab also measured RNA, which gives clues about which genes are active. The Coskun lab used mass spectrometry to measure ions, charged particles that give clues about the chemicals in the tissue.
+Two labs studied **eight overlapping protein markers** in different tonsil samples. For the Tay lab data, we estimate each signal from [pairs of molecular probes](docs/night-margins.md). The Tay lab also measured RNA, which gives clues about which genes are active. The Coskun lab used mass spectrometry to measure ions, charged particles that give clues about the chemicals in the tissue.
 
 ![The Tay lab measured RNA and protein signals at 9,087 tissue spots. The Coskun lab measured proteins and 189 ion signals in 31,156 cells. Eight protein markers overlap across separate samples.](docs/figures/tonsil-studies.svg)
 
@@ -183,7 +183,7 @@ Without a reference donor, a planned batch scored **0.674** against **0.631** fo
 
 A [follow-up on 256 new masks](docs/night-boundary.md) asked which region the user wanted to predict. At 15 sites, aiming the plan at that region scored **0.72508**, versus **0.71588** for general coverage. Updating a ranking-based plan after every reading scored just 0.00015 above its fixed version. These masks reuse the same two donors.
 
-When we [tested a different assay](docs/night-budget.md), 15 targeted sites still improved on 15 general sites. They fell behind 30 general sites on both external tissues. Even [without an RNA map](docs/night-position.md), aiming at the region helped. When RNA was available, it helped most by improving predictions at the same sites.
+When we [tested a different assay](docs/night-budget.md), 15 targeted sites still improved on 15 general sites. They fell behind 30 general sites on both external tissues. Even [without an RNA map](docs/night-position.md), aiming at the region helped. At the same sites, adding RNA together with a reference model and a different predictor helped more than changing which sites we chose.
 
 [First model search and controls](docs/search.md) · [All study notes](docs/night-index.md)
 

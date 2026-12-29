@@ -8,11 +8,11 @@
 
 Imagine a microscope that can follow only three cell families in each field after hour 24. Which families should it follow to find a strong signal for the protein ISL1 later?
 
-In [public movies of human stem cells](night-teague.md), we can replay that decision. Group related cells by their earliest observed ancestor. Train on one recording date and predict the other. Let each model choose three families in each of six microscope fields. Only then look at the later stain. A hit requires the family's average relative ISL1 rank to reach 0.75. An untraceable family still costs a slot.
+In [public movies of human stem cells](night-teague.md), we can replay that decision. Group related cells by their earliest observed ancestor. Train on one recording date and predict the other. Let each model choose three families in each of six microscope fields. Only then look at the later stain. For each linked cell at hour 24, average its descendants’ ISL1 percentiles within the field. A family counts as a hit when the mean across its linked cells reaches 0.75. A family with no result uses a slot and counts as a miss.
 
 ![In the 2022 recording, five spaced images found eight high-ISL1 families versus four with the current image or a burst. Requiring a link from every eligible member lowered the counts to four versus three.](figures/night-slots.svg)
 
-These are the [direct measurements](night-burst.md) from two wells on the 2022 test date. The spaced schedule was selected using 2021. Every method still needed ordinary tracking. The [same five images summarized over time](night-slots.md) found six hits. Four of the eight direct hits depended on [incomplete families](night-members.md). With uninterrupted tracking, only two direct hits remained, both in one field.
+These are the [direct measurements](night-burst.md) from two wells on the 2022 test date. The spaced schedule was selected using 2021. Every method still needed ordinary tracking. The [same five images summarized over time](night-slots.md) found six hits. Four of the eight direct hits depended on [incomplete families](night-members.md). With uninterrupted tracking, only two direct hits remained, both in one field. Requiring uninterrupted tracking and a result from every eligible member left one hit for each method.
 
 ## Did the advantage travel?
 
@@ -23,7 +23,7 @@ We checked **all 495 schedules** with one current reading and four earlier ones 
 | Question | Schedules passing on both dates |
 | --- | ---: |
 | Did the model [rank individual cells better](night-reverse.md) across three protein stains? | 296 / 495 |
-| Did it [rank families better](night-agreement.md) against the exact ISL1 hit flag? | 110 / 495 |
+| In a post hoc check, did it [rank families better](night-agreement.md) against the exact ISL1 hit flag? | 110 / 495 |
 | Did it find at least two more hits per date without losing a hit in any field? | 12 / 495 |
 | Did it both rank the hit flag better and pass the three-slot test? | **11 / 495** |
 
@@ -33,8 +33,8 @@ The ranking rule required an average gain of 0.030 in within-field Spearman corr
 
 | Data | What improved | What limits the claim |
 | --- | --- | --- |
-| [Worm embryos](night-atlas-score.md) | Five images reduced brightness forecast error by 5.83% versus a trained snapshot, improving 27 of 30 held-out reporter genes. | [Rank changes](night-change.md) were much harder. [Simulated recording errors](night-null.md) could mimic predictable changes even when true brightness stayed fixed. |
-| [Limited repeats](night-dim.md) | Following the brightest quarter gave the best average error at that budget. | It missed every nucleus entering that quarter from below by definition. Reserving slots for the lower group helped those entrants but increased overall error by 5.77%. |
+| [Worm embryos](night-atlas-score.md) | Five images reduced brightness forecast error by 5.83% versus a trained snapshot, improving 27 of 30 held-out reporter genes. The model used the mean and spread of previous readings without their order. | [Rank changes](night-change.md) were much harder. [Simulated recording errors](night-null.md) could mimic predictable changes even when true brightness stayed fixed. |
+| [Limited repeats](night-dim.md) | Following the brightest quarter gave the best average error at that budget. | It missed every nucleus entering that quarter from below by definition. Spending the whole budget below the brightest quarter reached 34.2% of entrants but raised overall error by 5.77% versus brightest first. |
 | [Mouse intestinal organoids](night-curvature.md) | Geometry improved the four-hour forecast on three original movies. | On ten additional movies, the simple average of two readings had lower error. Only 56 of 112 original eligible tracks had an outcome. |
 | [Fixed human tissue](night-position.md) | Aiming at a known region helped with 15 protein sites. RNA and a trained reference improved estimates even at the same locations. | [15 targeted sites beat 30 general sites](night-budget.md) on the original tonsils but lost on both external tissues. These are static spatial maps. |
 | [Live signaling and later RNA](night-transcript-score.md) | A signaling movie weakly predicted a panel of 100 genes at 150 minutes. | Average rank correlation was 0.095, close to 0.092 from a single history-calibrated level. |
@@ -45,7 +45,7 @@ None of the [three development targets](night-plan.md) passed. These goals were 
 
 | Development target | Closest primary result | Required result |
 | --- | --- | --- |
-| [Protein signals from RNA](night-consensus.md) | 0.71185 median correlation, up from 0.70607 | At least 0.72107 and improve both donors |
+| [Protein signals from RNA](night-consensus.md) | 0.71185 median correlation, up from 0.70607 | At least 0.72107289 and improve both donors |
 | [Organoid forecast](night-curvature.md) | Error 0.14289 by movie and 0.14404 by date | At most 0.14148 and 0.15135 |
 | [Sequential feedback](night-boundary.md) | Gains of 0.00196 scattered and 0.00812 regional against the same predictor | At least 0.010 for both, plus the reference comparison |
 

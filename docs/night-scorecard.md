@@ -4,7 +4,7 @@
 
 | Task | What would pass | Closest primary result | Verdict |
 | --- | --- | --- | --- |
-| [Estimate protein signals](night-consensus.md) | Median rank correlation at least 0.72107. Both donors improve. | **0.71185** from 0.70607. Both donors improved. | Missed the total |
+| [Estimate protein signals](night-consensus.md) | Median rank correlation at least 0.72107289. Both donors improve. | **0.71185** from 0.70607. Both donors improved. | Missed the total |
 | [Forecast organoid brightness](night-curvature.md) | Error at most 0.14148 by movie and 0.15135 by date | **0.14289** by movie from 0.14893, **0.14404** by date | Missed by movie |
 | [Choose protein sites using feedback](night-boundary.md) | At least +0.010 in both tests against both coverage comparisons | **+0.00196** scattered, **+0.00812** regional against the same predictor | Missed both |
 
@@ -14,7 +14,7 @@
 
 **Organoid movies.** At hour 4 predict hour 8 on the same 56 tracks with observable outcomes. Error is the mean absolute difference in units of the movie's hour 4 median. Movies receive equal weight even when all movies from a test date are excluded from training. The closest result reduced the original error by about 4%. On [ten more movies](night-curvature.md) it lost to a two-reading average, 0.21500 versus 0.18186.
 
-**Feedback.** Buy 15 readings. Compare choosing sequentially with choosing a fixed spread of sites using the same predictor, then compare with the original predictor and fixed coverage. Test both scattered hidden spots and a hidden region. Both comparisons must clear the threshold on both original masks and improve on fresh masks. A [plan made for the region in advance](night-pairplan.md) recovered nearly all the improvement. New masks reuse the same tissue.
+**Feedback.** Buy 15 readings. Compare choosing sequentially with choosing a fixed spread of sites using the same predictor, then compare with the original predictor and fixed coverage. Test both scattered hidden spots and a hidden region. Both comparisons must clear the threshold for both mask types on the 32 original masks per section and improve on fresh masks. A [plan made for the region in advance](night-pairplan.md) recovered nearly all the improvement. New masks reuse the same tissue.
 
 ## Check all three goals without downloading research data
 
