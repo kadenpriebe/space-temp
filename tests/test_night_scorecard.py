@@ -148,6 +148,7 @@ class AggregateIntegrity(unittest.TestCase):
         table = s.scorecard(self.root)
         methods = {row["study"]: row["method"] for row in table["forecast"]}
         self.assertEqual(methods["robust"], "robust")
+        self.assertEqual(methods["support"], "local_weight")
         # Rounding the two means first gives 0.01012021 on this row.
         (plan,) = (r for r in table["feedback"] if r["study"] == "pairplan")
         self.assertEqual(plan["fresh_region_same"], Decimal("0.01012020"))

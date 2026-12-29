@@ -9,8 +9,8 @@ from space_temp import night_benchmarks as b
 class BenchmarkRunner(unittest.TestCase):
     def test_complete_manifest_and_command_paths(self):
         a = b.manifest()
-        self.assertEqual(len(a), 21)
-        self.assertEqual(sum(t == "forecast" for t in a.values()), 9)
+        self.assertEqual(len(a), 22)
+        self.assertEqual(sum(t == "forecast" for t in a.values()), 10)
         for name, group in a.items():
             argv = b.command(name, group, Path("data"), Path("generated") / name, 2)
             self.assertEqual("--jobs" in argv, name in b.PARALLEL)

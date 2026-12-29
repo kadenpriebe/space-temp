@@ -148,6 +148,7 @@ def movies(root):
         ("contrast", "contrast"),
         ("robust", "robust"),
         ("scale", "proportional"),
+        ("support", "local_weight"),
     ]:
         table = read(root, study)
         folds = read(root, study, "folds")

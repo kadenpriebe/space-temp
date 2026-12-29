@@ -56,6 +56,7 @@ The left column opens a study or result. A plan states the comparisons for that 
 | [Geometry helped tell cells apart in the first three movies only](night-contrast.md) | [Plan](night-contrast-plan.md) |
 | [Should the model worry less about large errors?](night-robust.md) | [Plan](night-robust-plan.md) |
 | [Should brighter cells get larger corrections?](night-scale.md) | [Plan](night-scale-plan.md) |
+| [Distance flagged bad corrections on all ten additional movies](night-support.md) | [Plan](night-support-plan.md) |
 | [Does a tissue's own forecast history help on a return visit?](night-return.md) | [Plan](night-return-plan.md) · [Forecasts](night-return-fit.md) |
 | [A brightening correction hurt on the next recording session](night-driftcheck.md) | [Plan](night-driftcheck-plan.md) · [Forecasts](night-driftcheck-fit.md) |
 

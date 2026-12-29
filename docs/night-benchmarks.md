@@ -1,6 +1,6 @@
 # Refit a candidate and check it against the scorecard
 
-Use this guide to train the models behind the [21 primary comparisons](night-scorecard.md). For the separate experiment about which human cell families to follow, use the [three-slot replay](night-replay.md).
+Use this guide to train the models behind the [22 primary comparisons](night-scorecard.md). For the separate experiment about which human cell families to follow, use the [three-slot replay](night-replay.md).
 
 If you only want to check the reported decisions, run `python src/space_temp/night_scorecard.py` from the repository root. That takes no raw research data and uses only Python's standard library.
 
@@ -22,7 +22,7 @@ The names below match the rows of the [scorecard tables](../results/night/scorec
 | Task | Study names | Data |
 | --- | --- | --- |
 | Predict protein maps | `rna balance align stack roles graph range consensus` | Spatial assay download |
-| Predict brightness | `time sequence reliability curvature relative adapt contrast robust scale` | Original tracks, plus additional movies for every study except `time` |
+| Predict brightness | `time sequence reliability curvature relative adapt contrast robust scale support` | Original tracks, plus additional movies for every study except `time` |
 | Choose measurement sites | `policy learn boundary pairplan` | Spatial assay download |
 
 For the remaining studies, get the additional inputs needed for your task. The [organoid downloader](night-perturbations.md#reproduce-the-cutoff-audit) checks the source archive before retrieving the selected recordings.
@@ -40,7 +40,7 @@ python -m space_temp.night_benchmarks --only curvature stack pairplan --reuse-ma
 
 ## Rebuild all three decisions
 
-After downloading all inputs, omit `--only` to walk through all 21 studies. The runner rebuilds the scorecard from their outputs, then checks its three tables. Expect a substantial CPU run. Use a fresh destination if you want to rerun everything from scratch.
+After downloading all inputs, omit `--only` to walk through all 22 studies. The runner rebuilds the scorecard from their outputs, then checks its three tables. Expect a substantial CPU run. Use a fresh destination if you want to rerun everything from scratch.
 
 ```sh
 python -m space_temp.night_benchmarks --jobs 2 --reuse-matching

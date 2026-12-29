@@ -8,3 +8,4 @@ adapt,practice,0.14573703,0.14512515,False
 contrast,contrast,0.14485305,0.14984401,False
 robust,robust,0.14956048,0.14686922,False
 scale,proportional,0.14608209,0.14363478,False
+support,local_weight,0.14557112,0.14452705,False

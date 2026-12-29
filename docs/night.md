@@ -2,7 +2,7 @@
 
 **Earlier images can improve a forecast. They helped much less consistently when we had to decide which cells to keep following.** That distinction matters for Space-Temp, a project testing which measurements a future tissue model would actually need.
 
-[Check the 21 primary methods](night-scorecard.md) · [Reproduce the three-slot study](night-replay.md) · [Browse experiments by question](night-index.md)
+[Check the 22 primary methods](night-scorecard.md) · [Reproduce the three-slot study](night-replay.md) · [Browse experiments by question](night-index.md)
 
 ## A decision we can replay
 
@@ -41,7 +41,7 @@ With four slots for Current, only six of 495 three-slot schedules found more hit
 | --- | --- | --- |
 | [Worm embryos](night-atlas-score.md) | Five images reduced brightness forecast error by 5.83% versus a trained snapshot, improving 27 of 30 held-out reporter genes. The model used the mean and spread of previous readings without their order. | [Rank changes](night-change.md) were much harder. [Simulated recording errors](night-null.md) could mimic predictable changes even when true brightness stayed fixed. |
 | [Limited repeats](night-dim.md) | Following the brightest quarter gave the best average error at that budget. | It missed every nucleus entering that quarter from below by definition. Spending the whole budget below the brightest quarter reached 34.2% of entrants but raised overall error by 5.77% versus brightest first. |
-| [Mouse intestinal organoids](night-curvature.md) | Geometry improved the four-hour forecast on three original movies. | On ten additional movies, the simple average of two readings had lower error. Only 56 of 112 original eligible tracks had an outcome. |
+| [Mouse intestinal organoids](night-curvature.md) | Geometry improved the four-hour forecast on three original movies. | [Shrinking risky corrections](night-support.md) reduced error on each of ten additional movies. A simple average of two readings still won on eight. Only 56 of 112 original eligible tracks had an outcome. |
 | [Fixed human tissue](night-position.md) | Aiming at a known region helped with 15 protein sites. RNA and a trained reference improved estimates even at the same locations. | [15 targeted sites beat 30 general sites](night-budget.md) on the original tonsils but lost on both external tissues. These are static spatial maps. |
 | [Live signaling and later RNA](night-transcript-score.md) | A signaling movie weakly predicted a panel of 100 genes at 150 minutes. | Average rank correlation was 0.095, close to 0.092 from a single history-calibrated level. |
 

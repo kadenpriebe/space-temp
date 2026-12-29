@@ -10,7 +10,7 @@ Space-Temp tests whether a cell’s neighbors, its past and the molecules it con
 
 The goal is to extend [CONCERT](#the-model-i-want-to-build), a model of how cells respond to changes in their surroundings, into a **multimodal, spatiotemporal model**. That means combining different kinds of measurements across space and time. The public datasets each cover part of that problem. Our tests keep the samples separate. No single model here has observed a living organoid’s RNA, proteins and images together over time.
 
-[Read the main findings](docs/night.md) · [Check the 21 methods](docs/night-scorecard.md) · [Run the experiments](#run-the-experiments) · [Browse studies](docs/night-index.md) · [See the datasets](#space-temp-atlas)
+[Read the main findings](docs/night.md) · [Check the 22 methods](docs/night-scorecard.md) · [Run the experiments](#run-the-experiments) · [Browse studies](docs/night-index.md) · [See the datasets](#space-temp-atlas)
 
 ## What did we learn from the two cells?
 

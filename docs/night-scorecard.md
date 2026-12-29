@@ -1,6 +1,6 @@
 # Did we hit the original targets?
 
-**Zero of the three targets passed.** We evaluated 21 primary methods. The targets come from the [original plan](night-plan.md). Each row below uses a method designated before that experiment's final comparison. We show the closest result within each task for orientation. The data have been used repeatedly for development.
+**Zero of the three targets passed.** We evaluated 22 primary methods. The targets come from the [original plan](night-plan.md). Each row below uses a method designated before that experiment's final comparison. We show the closest result within each task for orientation. The data have been used repeatedly for development.
 
 | Task | What would pass | Closest primary result | Verdict |
 | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ The reader checks reference values, compares movie summaries with fold results a
 | Published rows | Candidate studies |
 | --- | --- |
 | [8 protein methods](../results/night/scorecard/protein.csv) | [RNA](night-rna.md), [gene pairs](night-balance.md), [alignment](night-align.md), [stack](night-stack.md), [probe roles](night-roles.md), [graph](night-graph.md), [longer training](night-range.md), [agreement](night-consensus.md) |
-| [9 organoid methods](../results/night/scorecard/forecast.csv) | [Initial correction](night-time.md), [sequence](night-sequence.md), [neighboring frames](night-reliability.md), [curvature](night-curvature.md), [relative geometry](night-relative.md), [local practice](night-adapt.md), [within-movie differences](night-contrast.md), [robust loss](night-robust.md), [proportional correction](night-scale.md) |
+| [10 organoid methods](../results/night/scorecard/forecast.csv) | [Initial correction](night-time.md), [sequence](night-sequence.md), [neighboring frames](night-reliability.md), [curvature](night-curvature.md), [relative geometry](night-relative.md), [local practice](night-adapt.md), [within-movie differences](night-contrast.md), [robust loss](night-robust.md), [proportional correction](night-scale.md), [distance check](night-support.md) |
 | [4 feedback methods](../results/night/scorecard/feedback.csv) | [Mixture](night-policy.md), [learned choice](night-learn.md), [boundary](night-boundary.md), [pairwise uncertainty](night-pairplan.md) |
 
 [Scoring code](../src/space_temp/night_scorecard.py) · [Tests](../tests/test_night_scorecard.py)
