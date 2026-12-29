@@ -18,3 +18,9 @@ Use every continuously named development track with a finite target four frames 
 Use four development folds with [exposure exclusions](night-catalog.md). Rank candidates by the pooled average of held-out gene errors, giving every development gene equal weight even when folds differ in size. Break exact ties in the order above, then by smaller width, smaller loss transition and earlier checkpoint. Retrain the winning configuration for each input set on all eligible development recordings. Also lock the best linear and neural alternatives, the first-and-latest average and the simple carry-forward predictions. Extras are diagnostic. Only the five selected models enter the [decision criteria](night-atlas-plan.md).
 
 Training windows, seeds and checkpoints are not additional biological replicates. We will separate the technical value of repeated readings from the claim that sequence order, spatial context or more frequent measurements matter.
+
+## Diagnostic added during development, before releasing any reserved outcomes
+
+One fixed additional comparator averages all five signals equally. It has no fitted parameters. A series of noisy readings can improve an estimate even when the true signal is constant. We therefore want to know how much the selected model adds over this simple average. It cannot enter the model search or change the original pass criteria.
+
+We will also summarize sensitivity to omitting one gene at a time, the small number of shared dates, recording era, fusion type, number of recordings per gene, signal scale and follow-up. The reserved set has only four genes represented by protein fusions. Seventeen genes have only a single recording. These are limits on how broadly to interpret a positive result.
