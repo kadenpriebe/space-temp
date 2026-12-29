@@ -1,0 +1,5 @@
+claim,method,control,rho,reference,gain,well_wins,marker_wins,decision
+history,history,reference,0.37374355,0.38168491,-0.00794136,0,1,miss
+identity,history,reassigned,0.37374355,0.36415278,0.00959077,2,2,pass
+frequency,history,two,0.37374355,0.38554107,-0.01179752,0,1,miss
+spatial,spatial,history,0.35272579,0.37374355,-0.02101776,0,0,miss
