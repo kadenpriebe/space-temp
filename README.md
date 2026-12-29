@@ -185,6 +185,8 @@ A [follow-up on 256 new masks](docs/night-boundary.md) asked which region the us
 
 When we [tested a different assay](docs/night-budget.md), 15 targeted sites still improved on 15 general sites. They fell behind 30 general sites on both external tissues. Even [without an RNA map](docs/night-position.md), aiming at the region helped. At the same sites, adding RNA together with a reference model and a different predictor helped more than changing which sites we chose.
 
+One last [test on the other lab’s tissue maps](docs/night-port.md) compared picking ten sites in a batch after the first five readings with picking them one at a time. Waiting for each new result changed average correlation by less than 0.001 on both tissues.
+
 [First model search and controls](docs/search.md) · [All study notes](docs/night-index.md)
 
 ## Space-Temp Atlas

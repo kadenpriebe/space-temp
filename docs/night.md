@@ -39,6 +39,8 @@ The ranking rule required an average gain of 0.030 in within-field Spearman corr
 | [Fixed human tissue](night-position.md) | Aiming at a known region helped with 15 protein sites. RNA and a trained reference improved estimates even at the same locations. | [15 targeted sites beat 30 general sites](night-budget.md) on the original tonsils but lost on both external tissues. These are static spatial maps. |
 | [Live signaling and later RNA](night-transcript-score.md) | A signaling movie weakly predicted a panel of 100 genes at 150 minutes. | Average rank correlation was 0.095, close to 0.092 from a single history-calibrated level. |
 
+**Would we wait for results between measurements?** In [the external lab’s fixed tissue maps](night-port.md), we first measured five sites. We then compared choosing ten more immediately with choosing one at a time after each result. Waiting changed average correlation by −0.00062 on tonsil and +0.00084 on lymph node. Neither passed the 0.002 threshold. A batch after the first five is a strong control for any claim about feedback.
+
 ## What missed the original goals?
 
 None of the [three development targets](night-plan.md) passed. These goals were fixed separately from the exploratory studies above. The [scorecard](night-scorecard.md) records each primary method, including failures.
