@@ -1,0 +1,13 @@
+study,donor,policy,rho,mean_distance
+lymph_node,A1_LN,general,0.24072509,19.19500608
+lymph_node,A1_LN,targeted,0.24658305,16.72404518
+lymph_node,D1_LN,general,0.19901836,18.25955814
+lymph_node,D1_LN,targeted,0.20499973,17.17841168
+sprox,A+B,general,0.68121464,16.67390538
+sprox,A+B,targeted,0.69202969,7.53468253
+sprox,D,general,0.75248820,14.54008612
+sprox,D,targeted,0.76088487,6.40159115
+tonsil,A1_TNSL,general,0.43779508,21.06037145
+tonsil,A1_TNSL,targeted,0.44944266,17.85720356
+tonsil,D1_TNSL,general,0.46754029,20.02203062
+tonsil,D1_TNSL,targeted,0.47369446,17.22475486

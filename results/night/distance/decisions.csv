@@ -1,0 +1,4 @@
+study,kernel,match,targeted,general,matched_targeted,matched_general,gain,matched_gain,target_premium,general_premium,excess,masks,gain_min,gain_wins,target_premium_min,target_premium_wins,excess_min,excess_wins,matched_gain_min,matched_gain_wins,gain_pass,target_premium_pass,excess_pass,passed
+lymph_node,rna,distance,0.21512129,0.21215233,0.20544549,0.20546663,0.00296896,-0.00002114,0.00967580,0.00668570,0.00299010,128,0.00198178,66,0.00539705,92,0.00297991,69,-0.00099813,61,True,True,True,True
+sprox,mixed,distance,0.72732602,0.71840110,0.72403639,0.71672330,0.00892492,0.00731308,0.00328964,0.00167780,0.00161184,128,0.00748453,125,0.00243184,112,0.00151928,81,0.00596525,125,True,True,False,False
+tonsil,rna,distance,0.46121676,0.45167148,0.44180576,0.43823123,0.00954527,0.00357453,0.01941100,0.01344025,0.00597075,128,0.00580120,90,0.01815131,110,0.00577972,79,0.00002148,65,True,True,True,True
